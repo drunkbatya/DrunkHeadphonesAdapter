@@ -797,6 +797,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 186.69) (xy 140.97 197.485)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9afd892-0171-436c-99c5-3f99de6933d6")
+	)
+	(wire
+		(pts
 			(xy 222.25 146.05) (xy 222.25 196.85)
 		)
 		(stroke
@@ -824,6 +834,16 @@
 			(type default)
 		)
 		(uuid "e4bb4d5a-bf4f-4f63-ac72-57137204da8f")
+	)
+	(wire
+		(pts
+			(xy 140.97 186.69) (xy 116.84 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5b43595-a54e-41ba-b218-d5c73b7435a2")
 	)
 	(wire
 		(pts
@@ -1585,6 +1605,16 @@
 				(justify left top)
 			)
 		)
+		(pin "BUCK_SYNC" input
+			(at 140.97 197.485 90)
+			(uuid "4aa3db48-e41e-402a-abb0-5a5a7a403203")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671"
@@ -1904,6 +1934,16 @@
 		(pin "USB_DIR" output
 			(at 116.84 182.88 0)
 			(uuid "4dd93f86-2612-414d-8171-18723fe41028")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUCK_SYNC" output
+			(at 116.84 186.69 0)
+			(uuid "6da31876-bccb-422b-bcbe-7b483875b7f1")
 			(effects
 				(font
 					(size 1.27 1.27)

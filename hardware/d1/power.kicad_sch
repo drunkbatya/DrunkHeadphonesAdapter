@@ -5,6 +5,204 @@
 	(uuid "1b9bfec2-91fd-4fc7-9f97-0554922d9ed2")
 	(paper "A4")
 	(lib_symbols
+		(symbol "CL05A105KA5NQNC_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 2 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CL05A105KA5NQNC"
+				(at 0 -2 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "JLCImport:CL05A105KA5NQNC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C52923"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro-Mechanics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "CL05A105KA5NQNC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C0402 C52923 CL05A105KA5NQNC Samsung Electro-Mechanics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CL05A105KA5NQNC_1_0_1"
+				(polyline
+					(pts
+						(xy -0.508 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.032) (xy -0.508 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "CL21A226MAQNNNE_1"
 			(pin_numbers
 				(hide yes)
@@ -326,9 +524,211 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "JLCImport:0402WGF2202TCE"
+		(symbol "JLCImport:0402CG220J500NT"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 2 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0402CG220J500NT"
+				(at 0 -2 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG220J500NT_C1555.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "22pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C1555"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "0402CG220J500NT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "0402CG220J500NT C0402 C1555 FH (Guangdong Fenghua Advanced Tech)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0402CG220J500NT_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -0.508 -2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "JLCImport:0402WGF1003TCE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -345,7 +745,7 @@
 					)
 				)
 			)
-			(property "Value" "0402WGF2202TCE"
+			(property "Value" "0402WGF1003TCE"
 				(at 0 -3.016 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -355,7 +755,7 @@
 					)
 				)
 			)
-			(property "Footprint" "JLCImport:0402WGF2202TCE"
+			(property "Footprint" "JLCImport:0402WGF1003TCE"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -366,7 +766,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF2202TCE_C25768.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -377,7 +777,7 @@
 					)
 				)
 			)
-			(property "Description" "-55℃~+155℃ 22kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -388,7 +788,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C25768"
+			(property "LCSC" "C25741"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -410,7 +810,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "0402WGF2202TCE"
+			(property "Manufacturer Part" "0402WGF1003TCE"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -421,7 +821,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "0402WGF2202TCE C25768 R0402 UNI-ROYAL(Uniroyal Elec)"
+			(property "ki_keywords" "0402WGF1003TCE C25741 R0402 UNI-ROYAL(Uniroyal Elec)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -432,7 +832,7 @@
 					)
 				)
 			)
-			(symbol "0402WGF2202TCE_0_1"
+			(symbol "0402WGF1003TCE_0_1"
 				(rectangle
 					(start -2.54 1.016)
 					(end 2.54 -1.016)
@@ -483,9 +883,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "JLCImport:0402WGF6202TCE"
+		(symbol "JLCImport:0402WGF1302TCE"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -502,7 +906,7 @@
 					)
 				)
 			)
-			(property "Value" "0402WGF6202TCE"
+			(property "Value" "0402WGF1302TCE"
 				(at 0 -3.016 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -512,7 +916,7 @@
 					)
 				)
 			)
-			(property "Footprint" "JLCImport:0402WGF6202TCE"
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -523,7 +927,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010000_UNI-ROYAL-Uniroyal-Elec-0402WGF6202TCE_C37825.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1302TCE_C25754.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -534,7 +938,7 @@
 					)
 				)
 			)
-			(property "Description" "-55℃~+155℃ 50V 62.5mW 62kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(property "Description" "-55℃~+155℃ 13kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -545,7 +949,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C37825"
+			(property "LCSC" "C25754"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -567,7 +971,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "0402WGF6202TCE"
+			(property "Manufacturer Part" "0402WGF1302TCE"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -578,7 +982,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "0402WGF6202TCE C37825 R0402 UNI-ROYAL(Uniroyal Elec)"
+			(property "ki_keywords" "0402WGF1302TCE C25754 R0402 UNI-ROYAL(Uniroyal Elec)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -589,7 +993,329 @@
 					)
 				)
 			)
-			(symbol "0402WGF6202TCE_0_1"
+			(symbol "0402WGF1302TCE_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "JLCImport:0402WGF330JTCE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 3.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0402WGF330JTCE"
+				(at 0 -3.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF330JTCE_C25105.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 33Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C25105"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "0402WGF330JTCE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "0402WGF330JTCE C25105 R0402 UNI-ROYAL(Uniroyal Elec)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0402WGF330JTCE_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "JLCImport:0402WGF3602TCE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 3.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0402WGF3602TCE"
+				(at 0 -3.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010000_UNI-ROYAL-Uniroyal-Elec-0402WGF3602TCE_C43676.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 36kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C43676"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "0402WGF3602TCE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "0402WGF3602TCE C43676 R0402 UNI-ROYAL(Uniroyal Elec)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0402WGF3602TCE_0_1"
 				(rectangle
 					(start -2.54 1.016)
 					(end 2.54 -1.016)
@@ -2014,7 +2740,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "JLCImport:CL31B225KBHNNNE"
+		(symbol "JLCImport:CL31B475KBHNNNE"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2037,7 +2763,7 @@
 					)
 				)
 			)
-			(property "Value" "CL31B225KBHNNNE"
+			(property "Value" "CL31B475KBHNNNE"
 				(at 0 -2 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2058,7 +2784,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31B225KBHNNNE_C50254.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31B475KBHNNNE_C51205.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2069,7 +2795,7 @@
 					)
 				)
 			)
-			(property "Description" "2.2uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2080,7 +2806,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C50254"
+			(property "LCSC" "C51205"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2102,7 +2828,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "CL31B225KBHNNNE"
+			(property "Manufacturer Part" "CL31B475KBHNNNE"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2113,7 +2839,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "C1206 C50254 CL31B225KBHNNNE Samsung Electro-Mechanics"
+			(property "ki_keywords" "C1206 C51205 CL31B475KBHNNNE Samsung Electro-Mechanics"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2124,7 +2850,7 @@
 					)
 				)
 			)
-			(symbol "CL31B225KBHNNNE_0_1"
+			(symbol "CL31B475KBHNNNE_0_1"
 				(polyline
 					(pts
 						(xy -1.27 0) (xy -0.508 0)
@@ -2202,6 +2928,307 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "JLCImport:LMR43610MB3RPER"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 9.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LMR43610MB3RPER"
+				(at 0 -9.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "JLCImport:LMR43610MB3RPER"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240328/1945F956277199B554C54A89765C8A2A.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "降压型 1A 3V~36V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C5899189"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TI(德州仪器)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "LMR43610MB3RPER"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C5899189 LMR43610MB3RPER TI(德州仪器) VQFN-9_L2.0-W2.0-P0.50-TL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LMR43610MB3RPER_0_1"
+				(circle
+					(center -16.51 6.35)
+					(radius 0.381)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 17.272 -7.62) (xy 17.3711 -7.6102) (xy 17.4664 -7.5813) (xy 17.5542 -7.5344) (xy 17.6312 -7.4712)
+						(xy 17.6944 -7.3942) (xy 17.7413 -7.3064) (xy 17.7702 -7.2111) (xy 17.78 -7.112) (xy 17.7702 7.2111)
+						(xy 17.7413 7.3064) (xy 17.6944 7.3942) (xy 17.6312 7.4712) (xy 17.5542 7.5344) (xy 17.4664 7.5813)
+						(xy 17.3711 7.6102) (xy 17.272 7.62) (xy -17.3711 7.6102) (xy -17.4664 7.5813) (xy -17.5542 7.5344)
+						(xy -17.6312 7.4712) (xy -17.6944 7.3942) (xy -17.7413 7.3064) (xy -17.7702 7.2111) (xy -17.78 7.112)
+						(xy -17.7702 -7.2111) (xy -17.7413 -7.3064) (xy -17.6944 -7.3942) (xy -17.6312 -7.4712) (xy -17.5542 -7.5344)
+						(xy -17.4664 -7.5813) (xy -17.3711 -7.6102) (xy -17.272 -7.62) (xy 17.272 -7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -20.32 5.08 0)
+					(length 2.54)
+					(name "RT/MODE/SYNC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -20.32 2.54 0)
+					(length 2.54)
+					(name "PGOOD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -20.32 0 0)
+					(length 2.54)
+					(name "EN/UVLO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -20.32 -2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -20.32 -5.08 0)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 -3.81 180)
+					(length 2.54)
+					(name "BOOT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 -1.27 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 1.27 180)
+					(length 2.54)
+					(name "VOUT/FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 3.81 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2539,7 +3566,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "JLCImport:SWPA4020S150MT"
+		(symbol "JLCImport:SWPA4030S6R8MT"
 			(pin_names
 				(offset 1.016)
 			)
@@ -2558,7 +3585,7 @@
 					)
 				)
 			)
-			(property "Value" "SWPA4020S150MT"
+			(property "Value" "SWPA4030S6R8MT"
 				(at 0 -2 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2568,7 +3595,7 @@
 					)
 				)
 			)
-			(property "Footprint" "JLCImport:SWPA4020S150MT"
+			(property "Footprint" "JLCImport:SWPA4030S6R8MT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2579,7 +3606,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310251551_Sunlord-SWPA4020S150MT_C36407.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2310251551_Sunlord-SWPA4030S6R8MT_C62684.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2590,7 +3617,7 @@
 					)
 				)
 			)
-			(property "Description" "1.35A 15uH 230mΩ 770mA ±20% SMD,4x4mm Power Inductors ROHS"
+			(property "Description" "1.6A 117mΩ 2.75A 6.8uH ±20% SMD,4x4mm Power Inductors ROHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2601,7 +3628,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C36407"
+			(property "LCSC" "C62684"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2623,7 +3650,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "SWPA4020S150MT"
+			(property "Manufacturer Part" "SWPA4030S6R8MT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2634,7 +3661,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "C36407 IND-SMD_L4.0-W4.0_SWPA4018S SWPA4020S150MT Sunlord"
+			(property "ki_keywords" "C62684 IND-SMD_L4.0-W4.0 SWPA4030S6R8MT Sunlord"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2645,7 +3672,7 @@
 					)
 				)
 			)
-			(symbol "SWPA4020S150MT_0_1"
+			(symbol "SWPA4030S6R8MT_0_1"
 				(arc
 					(start -4.2875 0.0178)
 					(mid -3.2753 1.0274)
@@ -2723,253 +3750,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "JLCImport:TPS560430XFDBVR"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 7.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TPS560430XFDBVR"
-				(at 0 -7.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "JLCImport:TPS560430XFDBVR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://datasheet.lcsc.com/szlcsc/2005271035_Texas-Instruments-TPS560430XFDBVR_C523980.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "-40℃~+125℃@(TJ) 1 1.1MHz 1V~34.2V 4V~36V 600mA 80uA Adjustable Buck Buck Built-in Yes SOT-23-6 DC-DC Converters ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C523980"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Texas Instruments"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "TPS560430XFDBVR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C523980 SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR TPS560430XFDBVR Texas Instruments"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TPS560430XFDBVR_0_1"
-				(circle
-					(center -5.08 3.81)
-					(radius 0.381)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 -5.08) (xy 5.9411 -5.0702) (xy 6.0364 -5.0413) (xy 6.1242 -4.9944) (xy 6.2012 -4.9312)
-						(xy 6.2644 -4.8542) (xy 6.3113 -4.7664) (xy 6.3402 -4.6711) (xy 6.35 -4.572) (xy 6.3402 4.6711)
-						(xy 6.3113 4.7664) (xy 6.2644 4.8542) (xy 6.2012 4.9312) (xy 6.1242 4.9944) (xy 6.0364 5.0413)
-						(xy 5.9411 5.0702) (xy 5.842 5.08) (xy -5.9411 5.0702) (xy -6.0364 5.0413) (xy -6.1242 4.9944)
-						(xy -6.2012 4.9312) (xy -6.2644 4.8542) (xy -6.3113 4.7664) (xy -6.3402 4.6711) (xy -6.35 4.572)
-						(xy -6.3402 -4.6711) (xy -6.3113 -4.7664) (xy -6.2644 -4.8542) (xy -6.2012 -4.9312) (xy -6.1242 -4.9944)
-						(xy -6.0364 -5.0413) (xy -5.9411 -5.0702) (xy -5.842 -5.08) (xy 5.842 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin unspecified line
-					(at -8.89 2.54 0)
-					(length 2.54)
-					(name "CB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -8.89 0 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -8.89 -2.54 0)
-					(length 2.54)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 8.89 -2.54 180)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 8.89 0 180)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 8.89 2.54 180)
-					(length 2.54)
-					(name "SW"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3854,7 +4634,7 @@
 	)
 	(text "To hold enegy on role switch events"
 		(exclude_from_sim no)
-		(at 155.194 33.274 0)
+		(at 250.444 43.434 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3874,7 +4654,7 @@
 	)
 	(text "Discharge diode"
 		(exclude_from_sim no)
-		(at 123.698 16.51 0)
+		(at 218.948 26.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3902,9 +4682,9 @@
 		)
 		(uuid "ca361b15-d4ca-4dd0-a532-16955bdc9ee2")
 	)
-	(text "SMPS 5-20V to 3.8V"
+	(text "SMPS 5-24V to 3.8V"
 		(exclude_from_sim no)
-		(at 60.96 28.194 0)
+		(at 104.14 24.384 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3913,22 +4693,10 @@
 		(uuid "cb66e9c7-1de6-4a16-9af9-61d1c1cd9e8d")
 	)
 	(junction
-		(at 162.56 36.83)
+		(at 257.81 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "061174aa-7d63-4900-82f7-aa61a5a9e627")
-	)
-	(junction
-		(at 24.13 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "170e2a88-49cc-4870-b024-60fd44c50c22")
-	)
-	(junction
-		(at 72.39 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "175e7837-daf1-4e3d-a8b2-879ce2a111ea")
 	)
 	(junction
 		(at 113.03 99.06)
@@ -3943,25 +4711,25 @@
 		(uuid "1a7ec57f-8169-4ea7-a520-6785291f051b")
 	)
 	(junction
-		(at 81.28 63.5)
+		(at 74.93 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1caf2469-1dad-44ae-a786-33efe4e542bd")
+		(uuid "1bb9fc17-4071-4e6a-8560-16731c94bf50")
 	)
 	(junction
-		(at 157.48 44.45)
+		(at 252.73 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "235d4668-5941-483d-a1b0-0a387e849d1d")
 	)
 	(junction
-		(at 87.63 50.8)
+		(at 104.14 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "26d324f1-fb25-4e36-812c-f2d7101beb31")
+		(uuid "25328b79-91b4-4497-854f-7133ca5dbe73")
 	)
 	(junction
-		(at 132.08 44.45)
+		(at 227.33 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "284e65e0-2abc-4cff-8067-fcb090a83e07")
@@ -3973,28 +4741,40 @@
 		(uuid "2c5314c5-c6ea-41d4-813c-10d34bc565d1")
 	)
 	(junction
-		(at 114.3 36.83)
+		(at 64.77 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d85afb2-c4bf-4642-9a7d-11648d74d2a2")
+	)
+	(junction
+		(at 132.08 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34459f8e-b135-4a5a-82e5-37f49ff0b9c8")
+	)
+	(junction
+		(at 64.77 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "388aab0f-7e78-4ec8-9cf3-b137e7ed3796")
+	)
+	(junction
+		(at 209.55 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3913e7d8-d780-4c95-8a10-75cbc7ad2add")
 	)
 	(junction
-		(at 93.98 63.5)
+		(at 74.93 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "469ae191-ba45-4ac1-898a-bfd1b80840bc")
+		(uuid "4b18b710-a2d0-491f-841a-7a5b5d5c58d4")
 	)
 	(junction
 		(at 133.35 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4bae72b8-3b78-4749-a6b0-e4aff59d1a38")
-	)
-	(junction
-		(at 81.28 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4cb6695f-8693-46c7-90ef-ab9847533dd3")
 	)
 	(junction
 		(at 69.85 102.87)
@@ -4015,16 +4795,10 @@
 		(uuid "4de9225f-7ef8-422b-8179-ec3efcc7539c")
 	)
 	(junction
-		(at 152.4 44.45)
+		(at 247.65 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51dfeffb-4837-49b0-af4e-7e19d2648636")
-	)
-	(junction
-		(at 87.63 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "53bf732d-9399-4b6c-bbe1-3373d424a382")
 	)
 	(junction
 		(at 68.58 156.21)
@@ -4033,34 +4807,22 @@
 		(uuid "53d1a641-0830-4608-80b0-4e6c3fba4665")
 	)
 	(junction
-		(at 72.39 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "54671d65-bf3e-4fa4-9c0f-c9a9a35a2fc0")
-	)
-	(junction
 		(at 191.77 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5753501e-a436-4214-b965-bae14d88369f")
 	)
 	(junction
-		(at 142.24 44.45)
+		(at 237.49 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ec8c919-0e06-4c97-9f66-fcb4756c09aa")
 	)
 	(junction
-		(at 72.39 48.26)
+		(at 137.16 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "60e3015f-d8a6-4369-b3c7-c5fb5dca9069")
-	)
-	(junction
-		(at 76.2 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "61372699-3e64-429c-8257-865a69534230")
+		(uuid "62b22208-09a3-48a0-99ac-a307281724da")
 	)
 	(junction
 		(at 57.15 113.03)
@@ -4069,10 +4831,22 @@
 		(uuid "6454b146-a8a9-43a1-ae53-0fdb66e6b9a9")
 	)
 	(junction
-		(at 142.24 36.83)
+		(at 237.49 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "68b57f27-068f-48eb-a4b2-1412fb76d67a")
+	)
+	(junction
+		(at 137.16 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b6e55de-871f-4707-a663-42b4d3d625cd")
+	)
+	(junction
+		(at 83.82 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71682974-e6ff-4be5-b6c6-bc3c37a4643b")
 	)
 	(junction
 		(at 40.64 152.4)
@@ -4081,16 +4855,28 @@
 		(uuid "7a524b29-a580-4ca6-93ac-19ac6a3086fa")
 	)
 	(junction
-		(at 67.31 63.5)
+		(at 154.94 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7d58daf2-febe-4a91-8fd6-75cb4b103530")
+		(uuid "7d081cae-fa85-491d-be4c-1ede94659e0f")
+	)
+	(junction
+		(at 69.85 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e76cadd-6ed5-4817-bfa3-da036777bfa2")
 	)
 	(junction
 		(at 109.22 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8008dede-212b-415b-a079-0f332cad3c28")
+	)
+	(junction
+		(at 149.86 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8296f610-1945-4452-8a4d-8b69488886cd")
 	)
 	(junction
 		(at 166.37 97.79)
@@ -4111,19 +4897,25 @@
 		(uuid "8f629b94-dee9-453b-88ce-418aa5ee0b41")
 	)
 	(junction
-		(at 137.16 36.83)
+		(at 232.41 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8fe33cf4-7e5a-445e-8408-20dd50cfbc4d")
 	)
 	(junction
-		(at 147.32 36.83)
+		(at 137.16 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92011fd3-3dc4-4b20-a381-4b0a98544aea")
+	)
+	(junction
+		(at 242.57 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "92444f94-8bd3-48e6-a0b9-a488666886e7")
 	)
 	(junction
-		(at 157.48 36.83)
+		(at 252.73 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93074d8e-d2f8-464a-a0ab-92541a0c8dfc")
@@ -4153,13 +4945,13 @@
 		(uuid "9d6409a2-3aaa-489c-9838-f6bed29e2c8c")
 	)
 	(junction
-		(at 59.69 50.8)
+		(at 69.85 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a624b845-6197-478a-aaf4-493606ce066d")
+		(uuid "a26c61b6-3e22-47d2-9bf8-407436a08224")
 	)
 	(junction
-		(at 137.16 44.45)
+		(at 232.41 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a69e1fd0-f9ac-4a6e-a0a2-db92bedb658a")
@@ -4177,22 +4969,22 @@
 		(uuid "afe32e4d-6c08-49c9-8871-e4426fc3017f")
 	)
 	(junction
-		(at 147.32 44.45)
+		(at 242.57 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b08209ee-0d4b-4dcc-8bed-f37425c9607d")
 	)
 	(junction
-		(at 34.29 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b28e56f2-5e83-4a00-a788-a2c8a0a44eec")
-	)
-	(junction
-		(at 128.27 36.83)
+		(at 223.52 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b5853043-ee4f-49c0-ab29-8d0b110a9abb")
+	)
+	(junction
+		(at 148.59 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b98b13a4-16fb-49b5-a142-2e0e8e306bb3")
 	)
 	(junction
 		(at 191.77 92.71)
@@ -4207,7 +4999,7 @@
 		(uuid "bbeb6611-f864-48b9-9eff-d216075acb5e")
 	)
 	(junction
-		(at 132.08 36.83)
+		(at 227.33 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bebf29d4-96e3-4fb5-be46-324f9c669db8")
@@ -4219,22 +5011,10 @@
 		(uuid "c1627572-1b9b-4b97-9b33-89f62b8b9c3e")
 	)
 	(junction
-		(at 57.15 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c2995b18-0ab3-47e6-beba-6948fae0bb70")
-	)
-	(junction
-		(at 162.56 44.45)
+		(at 257.81 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6d5c391-d09c-4b49-bd33-12abfa32a592")
-	)
-	(junction
-		(at 93.98 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c86c7b8b-f85b-4f68-9a5a-61047ca2417f")
 	)
 	(junction
 		(at 111.76 165.1)
@@ -4243,16 +5023,34 @@
 		(uuid "c8c2631a-34ed-414f-afa7-b28d31f8df56")
 	)
 	(junction
+		(at 109.22 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca4a78ce-22eb-4148-a724-e3c5ddbc16e8")
+	)
+	(junction
 		(at 111.76 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cabb2d8c-79ce-407f-af7a-fe113c9ac026")
 	)
 	(junction
-		(at 152.4 36.83)
+		(at 154.94 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ceea8d24-774a-480b-bdc9-9edcde83403a")
+	)
+	(junction
+		(at 247.65 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3391939-ecf8-4436-ae0a-0b17acc3d817")
+	)
+	(junction
+		(at 128.27 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d68d7420-bac9-46d3-b5f7-dd470713d649")
 	)
 	(junction
 		(at 113.03 111.76)
@@ -4291,10 +5089,22 @@
 		(uuid "e7819d91-7856-4fc5-99fa-8c308aaddfd3")
 	)
 	(junction
-		(at 57.15 63.5)
+		(at 64.77 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fc2bfb9a-08a9-46b0-bdfd-c8860d176c72")
+		(uuid "ea1048e9-4bd5-4a93-ba36-debf7ee27d2a")
+	)
+	(junction
+		(at 154.94 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed0b0e54-98ce-4906-bd8e-e086f11b92fb")
+	)
+	(junction
+		(at 81.28 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd2cc4f2-e446-4a26-9012-09872d75d777")
 	)
 	(junction
 		(at 44.45 152.4)
@@ -4308,9 +5118,13 @@
 		(color 0 0 0 0)
 		(uuid "fe188ad7-769d-4c59-84bc-a1e97183111e")
 	)
+	(no_connect
+		(at 83.82 43.18)
+		(uuid "a7d6d91c-2541-4c57-bc4c-f47a29385d3f")
+	)
 	(wire
 		(pts
-			(xy 152.4 44.45) (xy 157.48 44.45)
+			(xy 247.65 54.61) (xy 252.73 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4330,6 +5144,26 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 50.8) (xy 78.74 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a0b14d4-b6f6-4879-b8b9-2b58574c3b78")
+	)
+	(wire
+		(pts
+			(xy 74.93 45.72) (xy 74.93 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bfd0623-2d01-4356-9169-aee6ca32ce8f")
+	)
+	(wire
+		(pts
 			(xy 187.96 105.41) (xy 187.96 111.76)
 		)
 		(stroke
@@ -4340,7 +5174,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 25.4) (xy 115.57 25.4)
+			(xy 209.55 35.56) (xy 210.82 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4350,7 +5184,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 36.83) (xy 116.84 36.83)
+			(xy 204.47 46.99) (xy 212.09 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4400,23 +5234,23 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 25.4) (xy 114.3 36.83)
+			(xy 160.02 63.5) (xy 154.94 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14593fa1-3ece-4d62-a534-aabbfc3be5a9")
+	)
+	(wire
+		(pts
+			(xy 209.55 35.56) (xy 209.55 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "14ac6a7f-eeb2-44ea-980c-b4ceaa7aa192")
-	)
-	(wire
-		(pts
-			(xy 59.69 50.8) (xy 81.28 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14f5aff9-269b-4eaa-b6be-9fb21240b653")
 	)
 	(wire
 		(pts
@@ -4450,13 +5284,13 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 63.5) (xy 57.15 63.5)
+			(xy 132.08 63.5) (xy 132.08 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "21d66037-58ed-4d30-9584-74f5f67515e1")
+		(uuid "2162b42d-0f89-49a1-90de-b1ed3ad00e84")
 	)
 	(wire
 		(pts
@@ -4490,6 +5324,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 63.5) (xy 128.27 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28341f36-3714-4f73-81be-54810ac9b5a4")
+	)
+	(wire
+		(pts
 			(xy 66.04 113.03) (xy 69.85 113.03)
 		)
 		(stroke
@@ -4500,23 +5344,33 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 50.8) (xy 87.63 50.8)
+			(xy 59.69 45.72) (xy 74.93 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2ae1af4a-307a-4e85-819a-4af92a3c5a53")
+		(uuid "2a01e98e-dc8b-4b42-8e43-0847b679cf9c")
 	)
 	(wire
 		(pts
-			(xy 43.18 38.1) (xy 39.37 38.1)
+			(xy 149.86 59.69) (xy 149.86 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2e66a0bf-0209-46ac-aa8d-c31ddf1a8440")
+		(uuid "2b436713-8285-4a2c-b07b-a080195350a2")
+	)
+	(wire
+		(pts
+			(xy 128.27 63.5) (xy 132.08 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b4c2c08-46f3-45db-95fd-a7b52431212a")
 	)
 	(wire
 		(pts
@@ -4540,6 +5394,26 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 57.15) (xy 124.46 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3020032f-3abc-4e70-8250-87b9fe124273")
+	)
+	(wire
+		(pts
+			(xy 148.59 31.75) (xy 154.94 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "305a6592-591c-48be-aaa7-b1963479faa9")
+	)
+	(wire
+		(pts
 			(xy 40.64 152.4) (xy 40.64 160.02)
 		)
 		(stroke
@@ -4547,6 +5421,16 @@
 			(type default)
 		)
 		(uuid "3091b3fc-5822-4cdc-9203-90ae974ba734")
+	)
+	(wire
+		(pts
+			(xy 128.27 46.99) (xy 124.46 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "309bf273-95e8-4682-825a-eea133416b27")
 	)
 	(wire
 		(pts
@@ -4570,13 +5454,43 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 57.15) (xy 34.29 63.5)
+			(xy 148.59 43.18) (xy 148.59 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "342cf708-7ab2-4b93-9173-ba1d993cef0f")
+		(uuid "3306eaf2-1364-4f33-8c47-5b65e1f522e6")
+	)
+	(wire
+		(pts
+			(xy 109.22 31.75) (xy 137.16 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33aa9065-ca96-4f2a-941e-806cdd21ca9c")
+	)
+	(wire
+		(pts
+			(xy 83.82 40.64) (xy 74.93 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34701338-e903-4be4-be91-6f2c7a9731e2")
+	)
+	(wire
+		(pts
+			(xy 148.59 35.56) (xy 148.59 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35b41f8d-dabf-48c6-b23c-21deb75048e1")
 	)
 	(wire
 		(pts
@@ -4600,7 +5514,17 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 44.45) (xy 162.56 44.45)
+			(xy 104.14 63.5) (xy 109.22 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37a9738e-7055-424d-8c15-a1e4f0229126")
+	)
+	(wire
+		(pts
+			(xy 252.73 54.61) (xy 257.81 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4610,17 +5534,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 38.1) (xy 39.37 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39961dc7-ab39-4472-865a-8e16f65eeaf6")
-	)
-	(wire
-		(pts
-			(xy 128.27 25.4) (xy 128.27 36.83)
+			(xy 223.52 35.56) (xy 223.52 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4637,6 +5551,16 @@
 			(type default)
 		)
 		(uuid "3cb3f364-c510-4f7f-8161-e97e019eb32a")
+	)
+	(wire
+		(pts
+			(xy 74.93 63.5) (xy 104.14 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dfc3605-0f42-42ed-b72b-287bd877837e")
 	)
 	(wire
 		(pts
@@ -4700,23 +5624,13 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 50.8) (xy 87.63 54.61)
+			(xy 137.16 44.45) (xy 148.59 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4624ef84-e747-4ff3-a7b6-9d60c6b712c4")
-	)
-	(wire
-		(pts
-			(xy 24.13 57.15) (xy 34.29 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "466118b6-8cab-4c8e-a736-21f250bde737")
+		(uuid "46017885-93ad-4811-a7de-96cc10a1103a")
 	)
 	(wire
 		(pts
@@ -4727,16 +5641,6 @@
 			(type default)
 		)
 		(uuid "4903bb6d-5187-4b69-83fe-3409b09a62d0")
-	)
-	(wire
-		(pts
-			(xy 81.28 50.8) (xy 81.28 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a03cdf9-b87b-4054-a8e8-e5677eb19709")
 	)
 	(wire
 		(pts
@@ -4760,7 +5664,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 36.83) (xy 142.24 36.83)
+			(xy 232.41 46.99) (xy 237.49 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4780,23 +5684,13 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 48.26) (xy 76.2 48.26)
+			(xy 154.94 59.69) (xy 154.94 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "504000ca-f28d-4da9-907a-edb8e7c4d82b")
-	)
-	(wire
-		(pts
-			(xy 57.15 53.34) (xy 59.69 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53639334-a77b-47cc-8506-155add062477")
+		(uuid "569e0bd2-3880-476a-891c-97b85ce18bd9")
 	)
 	(wire
 		(pts
@@ -4840,23 +5734,23 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 48.26) (xy 72.39 53.34)
+			(xy 83.82 50.8) (xy 78.74 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "62f22727-b3cd-4125-a6bd-7ddb1a8fda0d")
+		(uuid "618b9309-1c48-4700-a091-50ed13341ae6")
 	)
 	(wire
 		(pts
-			(xy 93.98 54.61) (xy 93.98 50.8)
+			(xy 83.82 57.15) (xy 83.82 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "62fac0ee-effd-48c2-bbd1-562d802ea7cb")
+		(uuid "633459de-3efd-47d9-8bba-417967a111b8")
 	)
 	(wire
 		(pts
@@ -4870,13 +5764,13 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 45.72) (xy 36.83 45.72)
+			(xy 137.16 31.75) (xy 148.59 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "669e0f76-d73d-42d4-bdd2-917ce1b6f255")
+		(uuid "64abeb9c-48cf-431c-87b8-78b1eff1e573")
 	)
 	(wire
 		(pts
@@ -4890,17 +5784,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 62.23) (xy 87.63 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68b5e7d9-7657-4fd6-8e6a-8513cff49734")
-	)
-	(wire
-		(pts
-			(xy 147.32 44.45) (xy 152.4 44.45)
+			(xy 242.57 54.61) (xy 247.65 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4910,7 +5794,17 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 36.83) (xy 167.64 36.83)
+			(xy 137.16 54.61) (xy 137.16 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e801f10-685c-4da4-a6bb-d127903fb433")
+	)
+	(wire
+		(pts
+			(xy 257.81 46.99) (xy 262.89 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4930,53 +5824,83 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 36.83) (xy 76.2 48.26)
+			(xy 99.06 57.15) (xy 83.82 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6fdec5f2-95f8-4ae0-ae6d-975e81d58e2a")
+		(uuid "7093e9c5-816f-417d-806a-eefb5dcd4f78")
 	)
 	(wire
 		(pts
-			(xy 59.69 50.8) (xy 59.69 53.34)
+			(xy 59.69 48.26) (xy 81.28 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7227f451-0417-4a8d-915b-d8da14e49e19")
+		(uuid "7154c18e-fbcf-4983-a26d-da4c42a664be")
 	)
 	(wire
 		(pts
-			(xy 67.31 63.5) (xy 81.28 63.5)
+			(xy 59.69 48.26) (xy 59.69 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "74aaf301-8330-4087-b864-0ff2ee15fd13")
+		(uuid "720cb6cb-7b70-460e-b0e0-fa93bd534b03")
 	)
 	(wire
 		(pts
-			(xy 24.13 45.72) (xy 24.13 46.99)
+			(xy 59.69 63.5) (xy 74.93 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "76be0a54-f5c2-45cf-a8dc-6c6dbeb5b37d")
+		(uuid "730f9816-d3b0-47d2-bfe3-614e13d45024")
 	)
 	(wire
 		(pts
-			(xy 81.28 63.5) (xy 87.63 63.5)
+			(xy 149.86 63.5) (xy 154.94 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7aa29117-8894-479b-93b6-d8b14517c53a")
+		(uuid "75d58754-115e-4bcd-a697-49f42a0fb8d9")
+	)
+	(wire
+		(pts
+			(xy 81.28 45.72) (xy 81.28 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77eee606-41a7-44f8-af69-616b7347286e")
+	)
+	(wire
+		(pts
+			(xy 83.82 45.72) (xy 81.28 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7834fa80-e81b-4fa7-9731-1fcc2180ce9b")
+	)
+	(wire
+		(pts
+			(xy 137.16 63.5) (xy 132.08 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ac41b56-b407-4cc5-ba73-071a819eb230")
 	)
 	(wire
 		(pts
@@ -5010,36 +5934,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 50.8) (xy 39.37 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80f17399-5047-4ca8-8a5b-e88bdb1eec23")
-	)
-	(wire
-		(pts
-			(xy 93.98 63.5) (xy 100.33 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82077ee0-46dc-477d-afbc-0cae3d7f0f1e")
-	)
-	(wire
-		(pts
-			(xy 57.15 48.26) (xy 60.96 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8224fd38-bf13-44a2-943b-5fec1e3cda11")
-	)
-	(wire
-		(pts
 			(xy 109.22 106.68) (xy 109.22 99.06)
 		)
 		(stroke
@@ -5050,13 +5944,13 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 38.1) (xy 57.15 48.26)
+			(xy 137.16 31.75) (xy 137.16 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "82acddbe-be13-47ab-90eb-18d0961dbfd5")
+		(uuid "82b02af9-5277-440f-8570-228adba43517")
 	)
 	(wire
 		(pts
@@ -5080,16 +5974,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 62.23) (xy 93.98 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ad7f756-1c5b-4cd3-b46e-8fe6f996a8e9")
-	)
-	(wire
-		(pts
 			(xy 167.64 105.41) (xy 162.56 105.41)
 		)
 		(stroke
@@ -5097,16 +5981,6 @@
 			(type default)
 		)
 		(uuid "8e557a45-b749-43a0-b61c-2ddfd0d29847")
-	)
-	(wire
-		(pts
-			(xy 71.12 48.26) (xy 72.39 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e6e60ea-4daf-4b03-bf36-c3c021f231a3")
 	)
 	(wire
 		(pts
@@ -5140,6 +6014,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 41.91) (xy 124.46 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9048a871-3a72-48cc-9598-a0cf949248c3")
+	)
+	(wire
+		(pts
 			(xy 191.77 110.49) (xy 191.77 111.76)
 		)
 		(stroke
@@ -5170,7 +6054,17 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 25.4) (xy 125.73 25.4)
+			(xy 128.27 53.34) (xy 128.27 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "973c039b-a45c-4231-926a-24b5cd2ba2b6")
+	)
+	(wire
+		(pts
+			(xy 223.52 35.56) (xy 220.98 35.56)
 		)
 		(stroke
 			(width 0)
@@ -5190,7 +6084,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 44.45) (xy 142.24 44.45)
+			(xy 232.41 54.61) (xy 237.49 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5220,13 +6114,23 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 50.8) (xy 96.52 50.8)
+			(xy 137.16 63.5) (xy 149.86 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9e28a12f-f25e-4897-9063-dbea87d6f423")
+		(uuid "9dd36906-67d7-470c-acf5-da3190de3ce1")
+	)
+	(wire
+		(pts
+			(xy 59.69 38.1) (xy 64.77 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e8b40fa-8222-468d-a482-d9a230458a21")
 	)
 	(wire
 		(pts
@@ -5250,13 +6154,23 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 66.04) (xy 57.15 63.5)
+			(xy 64.77 38.1) (xy 64.77 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a6cd0d04-2c6f-4192-9896-6f1900c7007e")
+		(uuid "a10e9055-4ccc-4e15-8629-94178250637b")
+	)
+	(wire
+		(pts
+			(xy 154.94 31.75) (xy 154.94 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a38c63c9-63c1-43a7-8ff0-52915c6bf30a")
 	)
 	(wire
 		(pts
@@ -5270,6 +6184,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 63.5) (xy 69.85 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae7c1d92-330d-4683-b9f1-88f335fc0e52")
+	)
+	(wire
+		(pts
 			(xy 38.1 162.56) (xy 38.1 166.37)
 		)
 		(stroke
@@ -5280,17 +6204,17 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 53.34) (xy 39.37 53.34)
+			(xy 124.46 44.45) (xy 137.16 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b1b9d95c-143b-41e3-96fe-6a2bb4fbcc0d")
+		(uuid "af4351e3-b7a1-4202-8a68-fadca0a3699f")
 	)
 	(wire
 		(pts
-			(xy 147.32 36.83) (xy 152.4 36.83)
+			(xy 242.57 46.99) (xy 247.65 46.99)
 		)
 		(stroke
 			(width 0)
@@ -5300,7 +6224,17 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 44.45) (xy 167.64 44.45)
+			(xy 160.02 59.69) (xy 160.02 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b22d2de5-fbea-4759-ac8a-0b3f6df1c91b")
+	)
+	(wire
+		(pts
+			(xy 257.81 54.61) (xy 262.89 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5330,17 +6264,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 48.26) (xy 87.63 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3e46dc3-25a8-4129-9f9c-cf1d129bdcd7")
-	)
-	(wire
-		(pts
-			(xy 142.24 36.83) (xy 147.32 36.83)
+			(xy 237.49 46.99) (xy 242.57 46.99)
 		)
 		(stroke
 			(width 0)
@@ -5360,23 +6284,13 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 63.5) (xy 67.31 63.5)
+			(xy 64.77 48.26) (xy 64.77 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b8fa79dc-5dc3-45e7-9d08-5725c4c69f17")
-	)
-	(wire
-		(pts
-			(xy 57.15 50.8) (xy 59.69 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b99cc9de-ec49-42e3-9a7a-4a37b04fef45")
+		(uuid "b7fe5971-1808-4e6b-adac-68272ae678bc")
 	)
 	(wire
 		(pts
@@ -5400,16 +6314,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 38.1) (xy 57.15 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdeb2474-bac7-48e1-9096-502afafef58c")
-	)
-	(wire
-		(pts
 			(xy 46.99 160.02) (xy 40.64 160.02)
 		)
 		(stroke
@@ -5420,13 +6324,13 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 63.5) (xy 93.98 63.5)
+			(xy 78.74 31.75) (xy 99.06 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c2173fc7-d17e-4605-9391-6283dbc8919f")
+		(uuid "c37d3fd3-756b-41e7-95c5-61c6f9fbbdc7")
 	)
 	(wire
 		(pts
@@ -5490,16 +6394,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 45.72) (xy 36.83 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb59a884-c4a0-4dbc-adc1-1a7ee8bc687b")
-	)
-	(wire
-		(pts
 			(xy 134.62 111.76) (xy 125.73 111.76)
 		)
 		(stroke
@@ -5517,6 +6411,16 @@
 			(type default)
 		)
 		(uuid "cbdc194d-3a5f-4587-8b0a-88b2d2cb4b49")
+	)
+	(wire
+		(pts
+			(xy 64.77 63.5) (xy 64.77 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc380759-5151-4a28-8262-2e7be48cb248")
 	)
 	(wire
 		(pts
@@ -5550,7 +6454,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 36.83) (xy 128.27 36.83)
+			(xy 222.25 46.99) (xy 223.52 46.99)
 		)
 		(stroke
 			(width 0)
@@ -5570,7 +6474,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 44.45) (xy 137.16 44.45)
+			(xy 204.47 54.61) (xy 232.41 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5580,7 +6484,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 36.83) (xy 162.56 36.83)
+			(xy 252.73 46.99) (xy 257.81 46.99)
 		)
 		(stroke
 			(width 0)
@@ -5620,6 +6524,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 189.23) (xy 35.56 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df3074ca-f69c-46a1-a336-7a6bdcd3569b")
+	)
+	(wire
+		(pts
 			(xy 114.3 106.68) (xy 109.22 106.68)
 		)
 		(stroke
@@ -5640,7 +6554,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 44.45) (xy 147.32 44.45)
+			(xy 237.49 54.61) (xy 242.57 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5650,7 +6564,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 53.34) (xy 72.39 53.34)
+			(xy 149.86 49.53) (xy 154.94 49.53)
 		)
 		(stroke
 			(width 0)
@@ -5700,13 +6614,23 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 36.83) (xy 157.48 36.83)
+			(xy 247.65 46.99) (xy 252.73 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e843784f-d3ec-42aa-9d67-a0ed71d8a80c")
+	)
+	(wire
+		(pts
+			(xy 81.28 48.26) (xy 83.82 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb67b589-234f-4c5e-ab2b-2d67272df12a")
 	)
 	(wire
 		(pts
@@ -5730,6 +6654,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 62.23) (xy 59.69 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee23ed87-e949-4d05-8c97-1c43f1a05f6a")
+	)
+	(wire
+		(pts
 			(xy 191.77 111.76) (xy 187.96 111.76)
 		)
 		(stroke
@@ -5750,13 +6684,13 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 36.83) (xy 82.55 36.83)
+			(xy 154.94 49.53) (xy 160.02 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f0239689-b351-4388-8b4b-19afc0580357")
+		(uuid "ee4b7fd7-4d64-46a0-9f64-c9f0251e71fb")
 	)
 	(wire
 		(pts
@@ -5780,16 +6714,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 57.15) (xy 34.29 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3362292-98b3-4f54-b176-9a5b8d46275d")
-	)
-	(wire
-		(pts
 			(xy 162.56 97.79) (xy 166.37 97.79)
 		)
 		(stroke
@@ -5810,7 +6734,27 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 36.83) (xy 137.16 36.83)
+			(xy 74.93 40.64) (xy 74.93 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6fc6d1b-82fb-4813-a81c-25d398b875b1")
+	)
+	(wire
+		(pts
+			(xy 69.85 48.26) (xy 69.85 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8ca7bc0-ee8d-47e0-8372-f3d68b50b07f")
+	)
+	(wire
+		(pts
+			(xy 223.52 46.99) (xy 232.41 46.99)
 		)
 		(stroke
 			(width 0)
@@ -5837,6 +6781,47 @@
 			(type default)
 		)
 		(uuid "fab8a92f-f90c-407b-acd0-f25878d104d5")
+	)
+	(wire
+		(pts
+			(xy 124.46 57.15) (xy 124.46 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feec1d17-bc3b-43bf-bcec-57707cb1c758")
+	)
+	(label "BUCK_SYNC"
+		(at 49.53 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1166de01-03cd-4c9f-aed3-122812327b37")
+	)
+	(label "BUCK_SYNC"
+		(at 35.56 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "837ab6d7-7328-426a-b347-9c98fbd5b041")
+	)
+	(hierarchical_label "BUCK_SYNC"
+		(shape input)
+		(at 31.75 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bdc0902b-14a1-4345-bc72-d5d17f7bd7a5")
 	)
 	(symbol
 		(lib_id "power:+3V8")
@@ -5918,7 +6903,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:CL21A226MAQNNNE")
-		(at 72.39 58.42 270)
+		(at 154.94 54.61 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5928,7 +6913,7 @@
 		(dnp no)
 		(uuid "075a0400-ce84-4396-a056-261ad86447d0")
 		(property "Reference" "C5"
-			(at 71.374 59.944 0)
+			(at 153.924 56.134 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5939,7 +6924,7 @@
 			)
 		)
 		(property "Value" "22uF 25V X5R"
-			(at 73.914 66.802 0)
+			(at 156.464 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5949,7 +6934,7 @@
 			)
 		)
 		(property "Footprint" "JLCImport:CL21A226MAQNNNE"
-			(at 72.39 58.42 0)
+			(at 154.94 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5960,7 +6945,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
-			(at 72.39 58.42 0)
+			(at 154.94 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5971,7 +6956,7 @@
 			)
 		)
 		(property "Description" "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 72.39 58.42 0)
+			(at 154.94 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5982,7 +6967,7 @@
 			)
 		)
 		(property "LCSC" "C45783"
-			(at 72.39 58.42 0)
+			(at 154.94 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5993,7 +6978,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 72.39 58.42 0)
+			(at 154.94 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6004,7 +6989,7 @@
 			)
 		)
 		(property "Manufacturer Part" "CL21A226MAQNNNE"
-			(at 72.39 58.42 0)
+			(at 154.94 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6032,7 +7017,7 @@
 	(symbol
 		(lib_name "CL21A226MAQNNNE_1")
 		(lib_id "JLCImport:CL21A226MAQNNNE")
-		(at 67.31 58.42 270)
+		(at 149.86 54.61 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6042,7 +7027,7 @@
 		(dnp no)
 		(uuid "09c9e6c8-ba9f-4b0e-a317-87f8d8172af3")
 		(property "Reference" "C75"
-			(at 66.04 59.944 0)
+			(at 148.59 56.134 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6053,7 +7038,7 @@
 			)
 		)
 		(property "Value" "22uF 25V X5R"
-			(at 68.834 66.802 0)
+			(at 151.384 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6063,7 +7048,7 @@
 			)
 		)
 		(property "Footprint" "JLCImport:CL21A226MAQNNNE"
-			(at 67.31 58.42 0)
+			(at 149.86 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6074,7 +7059,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
-			(at 67.31 58.42 0)
+			(at 149.86 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6085,7 +7070,7 @@
 			)
 		)
 		(property "Description" "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 67.31 58.42 0)
+			(at 149.86 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6096,7 +7081,7 @@
 			)
 		)
 		(property "LCSC" "C45783"
-			(at 67.31 58.42 0)
+			(at 149.86 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6107,7 +7092,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 67.31 58.42 0)
+			(at 149.86 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6118,7 +7103,7 @@
 			)
 		)
 		(property "Manufacturer Part" "CL21A226MAQNNNE"
-			(at 67.31 58.42 0)
+			(at 149.86 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6145,7 +7130,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:C3216X5R1E476MTJ00E")
-		(at 132.08 40.64 90)
+		(at 227.33 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6155,7 +7140,7 @@
 		(dnp no)
 		(uuid "0d22e75b-c89d-4478-b549-0c0ead1ec6ed")
 		(property "Reference" "C9"
-			(at 130.81 41.91 0)
+			(at 226.06 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6166,7 +7151,7 @@
 			)
 		)
 		(property "Value" "47uF 25V X5R"
-			(at 133.604 42.164 0)
+			(at 228.854 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6177,7 +7162,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 132.08 40.64 0)
+			(at 227.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6188,7 +7173,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-C3216X5R1E476MTJ00E_C76659.pdf"
-			(at 132.08 40.64 0)
+			(at 227.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6199,7 +7184,7 @@
 			)
 		)
 		(property "Description" "25V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 132.08 40.64 0)
+			(at 227.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6210,7 +7195,7 @@
 			)
 		)
 		(property "LCSC" "C76659"
-			(at 132.08 40.64 0)
+			(at 227.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6221,7 +7206,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 132.08 40.64 0)
+			(at 227.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6232,7 +7217,7 @@
 			)
 		)
 		(property "Manufacturer Part" "C3216X5R1E476MTJ00E"
-			(at 132.08 40.64 0)
+			(at 227.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6252,84 +7237,6 @@
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
 					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V8")
-		(at 24.13 35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0ec85f8e-6018-4b9e-b749-fbea9b909046")
-		(property "Reference" "#PWR021"
-			(at 24.13 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V8"
-			(at 24.13 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 24.13 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 24.13 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V8\""
-			(at 24.13 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5061ec59-c6b6-4b15-b94d-4a5675129d3b")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -6408,6 +7315,84 @@
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 59.69 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12f2b575-9f3f-49e6-92c5-b265202b947d")
+		(property "Reference" "TP7"
+			(at 55.118 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_IN"
+			(at 52.07 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 64.77 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61bd94e5-7116-4879-9780-a4d495044bfb")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -6530,6 +7515,121 @@
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
 					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:0402WGF1302TCE")
+		(at 137.16 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15a91c5d-43e2-47a6-b562-190066b0116a")
+		(property "Reference" "R3"
+			(at 139.7 48.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "13kΩ"
+			(at 139.7 50.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 137.16 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1302TCE_C25754.pdf"
+			(at 137.16 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 13kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 137.16 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25754"
+			(at 137.16 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 137.16 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "0402WGF1302TCE"
+			(at 137.16 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "33622346-bc79-4c60-a94d-8a8ce63c0bf1")
+		)
+		(pin "1"
+			(uuid "c279069e-a8ea-4dc8-94f8-47d419758d3f")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -6737,8 +7837,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 57.15 66.04 0)
+		(lib_id "power:+5V")
+		(at 64.77 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6747,9 +7847,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1e5a328b-141f-4fd2-be24-7c62abf8f543")
-		(property "Reference" "#PWR020"
-			(at 57.15 72.39 0)
+		(uuid "1cb91d06-f5fb-41a8-ae30-03aa627486a2")
+		(property "Reference" "#PWR022"
+			(at 64.77 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6759,8 +7859,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 57.15 71.12 0)
+		(property "Value" "PWR_IN"
+			(at 64.77 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6770,7 +7870,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 66.04 0)
+			(at 64.77 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6781,7 +7881,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 66.04 0)
+			(at 64.77 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6791,8 +7891,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 66.04 0)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 64.77 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6803,12 +7903,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1204867-427d-4724-a705-51723482af1c")
+			(uuid "a514e125-7a7b-4d20-9932-200aadb9e935")
 		)
 		(instances
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "#PWR020")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -7129,6 +8229,119 @@
 		)
 	)
 	(symbol
+		(lib_id "JLCImport:SWPA4030S6R8MT")
+		(at 104.14 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "35d22bcf-ebf9-4cf6-8380-d87877186e9a")
+		(property "Reference" "L9"
+			(at 104.1133 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SWPA4030S6R8MT"
+			(at 104.1133 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:SWPA4030S6R8MT"
+			(at 104.14 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2310251551_Sunlord-SWPA4030S6R8MT_C62684.pdf"
+			(at 104.14 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.6A 117mΩ 2.75A 6.8uH ±20% SMD,4x4mm Power Inductors ROHS"
+			(at 104.14 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C62684"
+			(at 104.14 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sunlord"
+			(at 104.14 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "SWPA4030S6R8MT"
+			(at 104.14 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b064fb7d-a9cd-4e5a-8a4f-5002e60392c0")
+		)
+		(pin "2"
+			(uuid "abb6f218-370d-4556-b2d1-47dd58a16e29")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "L9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "JLCImport:TPS7A2018PDBVR")
 		(at 177.8 102.87 0)
 		(unit 1)
@@ -7251,6 +8464,121 @@
 		)
 	)
 	(symbol
+		(lib_id "JLCImport:0402WGF3602TCE")
+		(at 137.16 39.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "368a937e-0c76-4353-9bfd-c289b6ecf664")
+		(property "Reference" "R2"
+			(at 139.7 38.0999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "36kΩ"
+			(at 139.7 40.6399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 137.16 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010000_UNI-ROYAL-Uniroyal-Elec-0402WGF3602TCE_C43676.pdf"
+			(at 137.16 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 36kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 137.16 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C43676"
+			(at 137.16 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 137.16 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "0402WGF3602TCE"
+			(at 137.16 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2847c0d6-5ba0-4b21-8305-eebd8cb833e6")
+		)
+		(pin "2"
+			(uuid "243be78b-0e43-4280-acc2-3d1b04c4bfe9")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V8")
 		(at 91.44 146.05 0)
 		(unit 1)
@@ -7323,199 +8651,6 @@
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 87.63 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3a6f2715-6416-48ea-a8c7-033a3a0e9b85")
-		(property "Reference" "#PWR022"
-			(at 87.63 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_IN"
-			(at 87.63 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 87.63 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ba43d3b0-0bfa-4dc9-aaed-a5e331c0f394")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "JLCImport:0402WGF6202TCE")
-		(at 24.13 40.64 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3c223cf0-e101-40d5-b8cc-3f568c9ef0e2")
-		(property "Reference" "R2"
-			(at 26.67 39.3699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "62kΩ"
-			(at 26.67 41.9099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "JLCImport:0402WGF6202TCE"
-			(at 24.13 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010000_UNI-ROYAL-Uniroyal-Elec-0402WGF6202TCE_C37825.pdf"
-			(at 24.13 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+155℃ 50V 62.5mW 62kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 24.13 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C37825"
-			(at 24.13 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 24.13 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0402WGF6202TCE"
-			(at 24.13 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "acb225d1-13ea-40d6-a2a1-84b70644947b")
-		)
-		(pin "1"
-			(uuid "86b1481e-69eb-4e39-8562-dbc2d0923ff4")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -7713,8 +8848,8 @@
 		)
 	)
 	(symbol
-		(lib_id "JLCImport:SWPA4020S150MT")
-		(at 66.04 48.26 0)
+		(lib_id "JLCImport:0402CG220J500NT")
+		(at 148.59 39.37 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7723,29 +8858,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4039c539-6bd4-442b-95b1-6f9fba4690b7")
-		(property "Reference" "L2"
-			(at 66.0133 41.91 0)
+		(uuid "40337064-75de-4221-bf32-1aef104eb360")
+		(property "Reference" "C34"
+			(at 152.4 38.0999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "SWPA4020S150MT"
-			(at 66.0133 44.45 0)
+		(property "Value" "22pF 50V"
+			(at 152.4 40.6399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "JLCImport:SWPA4020S150MT"
-			(at 66.04 48.26 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 148.59 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7755,8 +8892,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310251551_Sunlord-SWPA4020S150MT_C36407.pdf"
-			(at 66.04 48.26 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG220J500NT_C1555.pdf"
+			(at 148.59 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7766,8 +8903,8 @@
 				)
 			)
 		)
-		(property "Description" "1.35A 15uH 230mΩ 770mA ±20% SMD,4x4mm Power Inductors ROHS"
-			(at 66.04 48.26 0)
+		(property "Description" "22pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 148.59 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7777,8 +8914,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C36407"
-			(at 66.04 48.26 0)
+		(property "LCSC" "C1555"
+			(at 148.59 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7788,8 +8925,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Sunlord"
-			(at 66.04 48.26 0)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 148.59 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7799,8 +8936,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SWPA4020S150MT"
-			(at 66.04 48.26 0)
+		(property "Manufacturer Part" "0402CG220J500NT"
+			(at 148.59 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7809,96 +8946,17 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "c346961a-8086-462e-b8c7-d396c6fce25e")
 		)
 		(pin "2"
-			(uuid "93bb88dd-b660-43c6-bf95-2a2857c0a3ae")
-		)
-		(pin "1"
-			(uuid "bcb54861-4c86-4de5-ba31-1b4713b88807")
+			(uuid "697f7620-fdbd-48cd-9a4a-f335a4f5ad40")
 		)
 		(instances
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "L2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 100.33 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "46d4fa3e-db74-455e-ac79-337da7ff68b1")
-		(property "Reference" "TP8"
-			(at 102.87 58.9279 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 102.87 61.4679 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 105.41 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 100.33 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f954846-301f-4f4e-8b65-7f8a0c13f912")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "TP8")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -8063,7 +9121,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:CL05B104KB54PNC")
-		(at 81.28 58.42 90)
+		(at 59.69 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8073,7 +9131,7 @@
 		(dnp no)
 		(uuid "4bd5733c-e115-4f3e-906c-890f9de0ea43")
 		(property "Reference" "C86"
-			(at 80.01 61.214 0)
+			(at 58.42 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8083,7 +9141,7 @@
 			)
 		)
 		(property "Value" "100nF 50V"
-			(at 82.804 65.024 0)
+			(at 61.214 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8093,7 +9151,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 81.28 58.42 0)
+			(at 59.69 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8104,7 +9162,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
-			(at 81.28 58.42 0)
+			(at 59.69 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8115,7 +9173,7 @@
 			)
 		)
 		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 81.28 58.42 0)
+			(at 59.69 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8126,7 +9184,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 81.28 58.42 0)
+			(at 59.69 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8137,7 +9195,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 81.28 58.42 0)
+			(at 59.69 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8148,7 +9206,7 @@
 			)
 		)
 		(property "Manufacturer Part" "CL05B104KB54PNC"
-			(at 81.28 58.42 0)
+			(at 59.69 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8288,87 +9346,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 82.55 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4c915102-b1b7-452f-9018-26629c4ff8ff")
-		(property "Reference" "TP6"
-			(at 85.09 32.2579 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "3V8"
-			(at 85.09 34.7979 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 87.63 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 82.55 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "de0633df-e8c0-462b-9bb4-a853b61d9986")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "JLCImport:C3216X5R1E476MTJ00E")
-		(at 152.4 40.64 90)
+		(at 247.65 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8378,7 +9357,7 @@
 		(dnp no)
 		(uuid "4efadd4c-2906-4c7a-9e20-5de25ed46637")
 		(property "Reference" "C59"
-			(at 151.13 41.91 0)
+			(at 246.38 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8389,7 +9368,7 @@
 			)
 		)
 		(property "Value" "47uF 25V X5R"
-			(at 153.924 42.164 0)
+			(at 249.174 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8400,7 +9379,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 152.4 40.64 0)
+			(at 247.65 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8411,7 +9390,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-C3216X5R1E476MTJ00E_C76659.pdf"
-			(at 152.4 40.64 0)
+			(at 247.65 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8422,7 +9401,7 @@
 			)
 		)
 		(property "Description" "25V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 152.4 40.64 0)
+			(at 247.65 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8433,7 +9412,7 @@
 			)
 		)
 		(property "LCSC" "C76659"
-			(at 152.4 40.64 0)
+			(at 247.65 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8444,7 +9423,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 152.4 40.64 0)
+			(at 247.65 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8455,7 +9434,7 @@
 			)
 		)
 		(property "Manufacturer Part" "C3216X5R1E476MTJ00E"
-			(at 152.4 40.64 0)
+			(at 247.65 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8481,8 +9460,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 109.22 44.45 0)
+		(lib_id "JLCImport:0402WGF1003TCE")
+		(at 74.93 58.42 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8491,9 +9470,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "61150402-0f3f-4571-b328-f8e9eb25492a")
-		(property "Reference" "#PWR060"
-			(at 109.22 50.8 0)
+		(uuid "525edd27-7015-4ffb-a8dc-b3079a460351")
+		(property "Reference" "R26"
+			(at 77.47 57.1499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100kΩ"
+			(at 77.47 59.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "JLCImport:0402WGF1003TCE"
+			(at 74.93 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8503,8 +9504,9 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 109.22 49.53 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
+			(at 74.93 58.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8513,8 +9515,101 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 109.22 44.45 0)
+		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 74.93 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 74.93 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 74.93 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "0402WGF1003TCE"
+			(at 74.93 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "34a20f15-9f7b-4e29-8622-def63448ec39")
+		)
+		(pin "1"
+			(uuid "fc1072ac-4bdb-4239-8c29-a0f233ffa66e")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 109.22 63.5 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "573de613-2ccb-43dc-998f-c39fa2cd4e0c")
+		(property "Reference" "TP8"
+			(at 111.76 65.5319 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND"
+			(at 111.76 68.0719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 104.14 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8525,7 +9620,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 44.45 0)
+			(at 104.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 109.22 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56ee180c-6bee-4d89-a179-5c0b745c43ed")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 204.47 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "61150402-0f3f-4571-b328-f8e9eb25492a")
+		(property "Reference" "#PWR060"
+			(at 204.47 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8536,7 +9709,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 44.45 0)
+			(at 204.47 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8560,7 +9733,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:C3216X5R1E476MTJ00E")
-		(at 162.56 40.64 90)
+		(at 257.81 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8570,7 +9743,7 @@
 		(dnp no)
 		(uuid "61c5caa7-9ad9-4d68-b852-2256e86ab161")
 		(property "Reference" "C61"
-			(at 161.29 41.91 0)
+			(at 256.54 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8581,7 +9754,7 @@
 			)
 		)
 		(property "Value" "47uF 25V X5R"
-			(at 164.084 42.164 0)
+			(at 259.334 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8592,7 +9765,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 162.56 40.64 0)
+			(at 257.81 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8603,7 +9776,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-C3216X5R1E476MTJ00E_C76659.pdf"
-			(at 162.56 40.64 0)
+			(at 257.81 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8614,7 +9787,7 @@
 			)
 		)
 		(property "Description" "25V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 162.56 40.64 0)
+			(at 257.81 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8625,7 +9798,7 @@
 			)
 		)
 		(property "LCSC" "C76659"
-			(at 162.56 40.64 0)
+			(at 257.81 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8636,7 +9809,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 162.56 40.64 0)
+			(at 257.81 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8647,7 +9820,7 @@
 			)
 		)
 		(property "Manufacturer Part" "C3216X5R1E476MTJ00E"
-			(at 162.56 40.64 0)
+			(at 257.81 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8796,7 +9969,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:C3216X5R1E476MTJ00E")
-		(at 137.16 40.64 90)
+		(at 232.41 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8806,7 +9979,7 @@
 		(dnp no)
 		(uuid "6296ca6e-086f-4716-81ff-5fd56025fe77")
 		(property "Reference" "C51"
-			(at 135.89 41.91 0)
+			(at 231.14 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8817,7 +9990,7 @@
 			)
 		)
 		(property "Value" "47uF 25V X5R"
-			(at 138.684 42.164 0)
+			(at 233.934 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8828,7 +10001,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 137.16 40.64 0)
+			(at 232.41 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8839,7 +10012,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-C3216X5R1E476MTJ00E_C76659.pdf"
-			(at 137.16 40.64 0)
+			(at 232.41 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8850,7 +10023,7 @@
 			)
 		)
 		(property "Description" "25V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 137.16 40.64 0)
+			(at 232.41 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8861,7 +10034,7 @@
 			)
 		)
 		(property "LCSC" "C76659"
-			(at 137.16 40.64 0)
+			(at 232.41 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8872,7 +10045,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 137.16 40.64 0)
+			(at 232.41 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8883,7 +10056,7 @@
 			)
 		)
 		(property "Manufacturer Part" "C3216X5R1E476MTJ00E"
-			(at 137.16 40.64 0)
+			(at 232.41 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8910,7 +10083,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:CL05B104KB54PNC")
-		(at 48.26 38.1 0)
+		(at 104.14 57.15 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8920,7 +10093,7 @@
 		(dnp no)
 		(uuid "65b7b79c-6bf8-4595-b0ae-4e1adee26559")
 		(property "Reference" "C79"
-			(at 45.466 36.83 0)
+			(at 106.934 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8930,7 +10103,7 @@
 			)
 		)
 		(property "Value" "100nF 50V"
-			(at 48.26 34.29 0)
+			(at 104.14 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8940,7 +10113,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 48.26 38.1 0)
+			(at 104.14 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8951,7 +10124,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
-			(at 48.26 38.1 0)
+			(at 104.14 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8962,7 +10135,7 @@
 			)
 		)
 		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 48.26 38.1 0)
+			(at 104.14 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8973,7 +10146,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 48.26 38.1 0)
+			(at 104.14 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8984,7 +10157,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 48.26 38.1 0)
+			(at 104.14 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8995,7 +10168,7 @@
 			)
 		)
 		(property "Manufacturer Part" "CL05B104KB54PNC"
-			(at 48.26 38.1 0)
+			(at 104.14 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9015,234 +10188,6 @@
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
 					(reference "C79")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "JLCImport:CL31B225KBHNNNE")
-		(at 87.63 58.42 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "677a3fdb-4184-4015-93d4-cab88a36d9b8")
-		(property "Reference" "C67"
-			(at 89.154 59.944 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2uF 50V X7R"
-			(at 85.852 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 87.63 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31B225KBHNNNE_C50254.pdf"
-			(at 87.63 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2.2uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 87.63 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C50254"
-			(at 87.63 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 87.63 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "CL31B225KBHNNNE"
-			(at 87.63 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fdc1c3f6-0e80-4663-ba49-ac1f9ff61ef8")
-		)
-		(pin "2"
-			(uuid "361c9ee6-17df-4204-9b1b-7c8634581724")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "C67")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "JLCImport:CL31B225KBHNNNE")
-		(at 93.98 58.42 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6c8a9390-afa1-480a-a28c-69abe1c7de31")
-		(property "Reference" "C68"
-			(at 95.504 59.944 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2uF 50V X7R"
-			(at 92.202 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 93.98 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31B225KBHNNNE_C50254.pdf"
-			(at 93.98 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2.2uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 93.98 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C50254"
-			(at 93.98 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 93.98 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "CL31B225KBHNNNE"
-			(at 93.98 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f86262ea-1686-4fcc-9008-204591220b00")
-		)
-		(pin "2"
-			(uuid "2fee4841-81a2-49be-bc9d-2d626823fad3")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "C68")
 					(unit 1)
 				)
 			)
@@ -9362,8 +10307,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V8")
-		(at 76.2 36.83 0)
+		(lib_id "JLCImport:0402WGF330JTCE")
+		(at 54.61 45.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9372,9 +10317,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "79a7036a-7f13-4a73-beec-5517b4444e54")
-		(property "Reference" "#PWR019"
-			(at 76.2 40.64 0)
+		(uuid "7b19a725-81df-422e-9299-432cae27ebb0")
+		(property "Reference" "R17"
+			(at 54.61 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33Ω"
+			(at 54.61 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 54.61 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9384,18 +10349,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V8"
-			(at 76.2 31.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 36.83 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF330JTCE_C25105.pdf"
+			(at 54.61 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9405,8 +10360,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 76.2 36.83 0)
+		(property "Description" "-55℃~+155℃ 33Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 54.61 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9416,8 +10371,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V8\""
-			(at 76.2 36.83 0)
+		(property "LCSC" "C25105"
+			(at 54.61 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9426,14 +10381,39 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 54.61 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "0402WGF330JTCE"
+			(at 54.61 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "40714d5a-faba-4984-88fe-9471116dfe95")
 		)
 		(pin "1"
-			(uuid "d1207f1c-fdb6-4928-934e-4102626bd3ce")
+			(uuid "62b8a25c-a1d4-4d7d-a8b4-5c7e4eb886d1")
 		)
 		(instances
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "#PWR019")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -9441,7 +10421,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 109.22 36.83 0)
+		(at 204.47 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9452,7 +10432,7 @@
 		(fields_autoplaced yes)
 		(uuid "7bbe735c-7706-4def-b8be-c506e83ffe90")
 		(property "Reference" "#PWR059"
-			(at 109.22 40.64 0)
+			(at 204.47 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9463,7 +10443,7 @@
 			)
 		)
 		(property "Value" "PWR_IN"
-			(at 109.22 31.75 0)
+			(at 204.47 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9473,7 +10453,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 36.83 0)
+			(at 204.47 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9484,7 +10464,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 36.83 0)
+			(at 204.47 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9495,7 +10475,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 109.22 36.83 0)
+			(at 204.47 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9512,6 +10492,84 @@
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
 					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ef2cd4a-0172-49af-acea-b9c378c0e1db")
+		(property "Reference" "#PWR020"
+			(at 104.14 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef03be51-8953-47a1-9db5-5f6e87999138")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -9591,6 +10649,120 @@
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
 					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:CL31B475KBHNNNE")
+		(at 69.85 57.15 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86676e6e-3f57-48f1-b550-8ae4dab81671")
+		(property "Reference" "C23"
+			(at 68.326 58.674 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7uF 50V"
+			(at 71.628 58.674 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 69.85 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31B475KBHNNNE_C51205.pdf"
+			(at 69.85 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 69.85 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C51205"
+			(at 69.85 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 69.85 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "CL31B475KBHNNNE"
+			(at 69.85 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "578eee33-a638-413f-872b-fecd05adb13f")
+		)
+		(pin "1"
+			(uuid "c9dda4b7-09e5-4dea-be66-53d3a539d10d")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -9937,6 +11109,252 @@
 		)
 	)
 	(symbol
+		(lib_id "JLCImport:LMR43610MB3RPER")
+		(at 104.14 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93792bc7-744e-4f35-a051-3852b30a5df0")
+		(property "Reference" "U9"
+			(at 104.14 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LMR43610MB3RPER"
+			(at 104.14 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:LMR43610MB3RPER"
+			(at 104.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240328/1945F956277199B554C54A89765C8A2A.pdf"
+			(at 104.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "降压型 1A 3V~36V"
+			(at 104.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5899189"
+			(at 104.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI(德州仪器)"
+			(at 104.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "LMR43610MB3RPER"
+			(at 104.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9f6d2d5a-6e74-4f29-b395-be602dd1303b")
+		)
+		(pin "3"
+			(uuid "da0e1fb6-2c00-4dbd-a752-8c01e3b4e16f")
+		)
+		(pin "1"
+			(uuid "17bac02e-910a-4cc4-856a-82f593907be0")
+		)
+		(pin "4"
+			(uuid "c0724dac-a850-49a5-bd3c-07b2941221de")
+		)
+		(pin "8"
+			(uuid "6cefce61-9bca-4f5e-aedc-2fd07d840daa")
+		)
+		(pin "9"
+			(uuid "7dd64141-3963-4afe-ab94-2a424f9511be")
+		)
+		(pin "7"
+			(uuid "c3e4d4e6-2af3-45bc-95c4-3ebaed06e54c")
+		)
+		(pin "6"
+			(uuid "8bfa912d-51eb-4a05-97db-51a4a5ccc284")
+		)
+		(pin "5"
+			(uuid "1b2b9f27-fe7f-4025-8bd1-5bf40f86119f")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:CL05B104KB54PNC")
+		(at 160.02 54.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "960126b0-4de1-4b47-8af9-9af6c8406e9b")
+		(property "Reference" "C80"
+			(at 158.75 57.658 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF 50V"
+			(at 161.544 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 160.02 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
+			(at 160.02 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 160.02 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 160.02 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 160.02 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "CL05B104KB54PNC"
+			(at 160.02 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e78073c9-c592-4c1b-8553-22408693a0bd")
+		)
+		(pin "1"
+			(uuid "174b0e36-7d0a-4dd9-b318-d7ac4b70c6ac")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "C80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 55.88 166.37 0)
 		(unit 1)
@@ -10009,6 +11427,163 @@
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 154.94 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b7bfbf7-c848-4fce-aa88-921758c1ea20")
+		(property "Reference" "TP6"
+			(at 157.48 27.1779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3V8"
+			(at 157.48 29.7179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 160.02 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 154.94 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2dae00db-b30c-4acb-9b04-0f1d91ee76a5")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V8")
+		(at 148.59 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b99b1a3-a92a-46ec-8a4c-0bb061a383c8")
+		(property "Reference" "#PWR019"
+			(at 148.59 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V8"
+			(at 148.59 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V8\""
+			(at 148.59 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0b619a7-b97b-4f48-aa54-864d372d5dc9")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -10093,133 +11668,8 @@
 		)
 	)
 	(symbol
-		(lib_id "JLCImport:TPS560430XFDBVR")
-		(at 48.26 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a0404fb2-922d-4e65-94fb-e1583e38ccdb")
-		(property "Reference" "U9"
-			(at 48.26 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS560430XFDBVR"
-			(at 48.26 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "JLCImport:TPS560430XFDBVR"
-			(at 48.26 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/szlcsc/2005271035_Texas-Instruments-TPS560430XFDBVR_C523980.pdf"
-			(at 48.26 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-40℃~+125℃@(TJ) 1 1.1MHz 1V~34.2V 4V~36V 600mA 80uA Adjustable Buck Buck Built-in Yes SOT-23-6 DC-DC Converters ROHS"
-			(at 48.26 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C523980"
-			(at 48.26 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 48.26 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "TPS560430XFDBVR"
-			(at 48.26 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e68127ed-6f57-4374-a734-e947d72d0f58")
-		)
-		(pin "3"
-			(uuid "805ad6ef-d694-410e-90ba-f4578195ef4f")
-		)
-		(pin "4"
-			(uuid "1d9c0616-3f68-435a-a584-784406556164")
-		)
-		(pin "5"
-			(uuid "93472007-fc55-4e70-a43c-5e5e598438d8")
-		)
-		(pin "1"
-			(uuid "d40956e9-878f-44e2-aaac-31cf9d7989e7")
-		)
-		(pin "6"
-			(uuid "163d5417-8e2a-4f6d-b7e2-62daec9a7e4b")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "U9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "JLCImport:SR1206JR-7W100RL")
-		(at 121.92 36.83 0)
+		(at 217.17 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10230,7 +11680,7 @@
 		(fields_autoplaced yes)
 		(uuid "a2c523b1-e302-4e4d-8881-c66d4b93da4e")
 		(property "Reference" "R1"
-			(at 121.92 30.48 0)
+			(at 217.17 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10240,7 +11690,7 @@
 			)
 		)
 		(property "Value" "100Ω 1206"
-			(at 121.92 33.02 0)
+			(at 217.17 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10250,7 +11700,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 121.92 36.83 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10261,7 +11711,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2012221940_YAGEO-SR1206JR-7W100RL_C874066.pdf"
-			(at 121.92 36.83 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10272,7 +11722,7 @@
 			)
 		)
 		(property "Description" "-55℃~+155℃ 100Ω 200V 500mW Thick Film Resistor ±100ppm/℃ ±5% 1206 Chip Resistor - Surface Mount ROHS"
-			(at 121.92 36.83 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10283,7 +11733,7 @@
 			)
 		)
 		(property "LCSC" "C874066"
-			(at 121.92 36.83 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10294,7 +11744,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 121.92 36.83 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10305,7 +11755,7 @@
 			)
 		)
 		(property "Manufacturer Part" "SR1206JR-7W100RL"
-			(at 121.92 36.83 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10411,7 +11861,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:C3216X5R1E476MTJ00E")
-		(at 167.64 40.64 90)
+		(at 262.89 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10421,7 +11871,7 @@
 		(dnp no)
 		(uuid "a7176a20-8877-4bb7-b0fc-3dec23b0b880")
 		(property "Reference" "C62"
-			(at 166.37 41.91 0)
+			(at 261.62 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10432,7 +11882,7 @@
 			)
 		)
 		(property "Value" "47uF 25V X5R"
-			(at 169.164 42.164 0)
+			(at 264.414 52.324 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10444,7 +11894,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 167.64 40.64 0)
+			(at 262.89 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10455,7 +11905,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-C3216X5R1E476MTJ00E_C76659.pdf"
-			(at 167.64 40.64 0)
+			(at 262.89 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10466,7 +11916,7 @@
 			)
 		)
 		(property "Description" "25V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 167.64 40.64 0)
+			(at 262.89 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10477,7 +11927,7 @@
 			)
 		)
 		(property "LCSC" "C76659"
-			(at 167.64 40.64 0)
+			(at 262.89 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10488,7 +11938,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 167.64 40.64 0)
+			(at 262.89 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10499,7 +11949,7 @@
 			)
 		)
 		(property "Manufacturer Part" "C3216X5R1E476MTJ00E"
-			(at 167.64 40.64 0)
+			(at 262.89 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10682,7 +12132,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:PMEG4010CEH_115")
-		(at 120.65 25.4 0)
+		(at 215.9 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10692,7 +12142,7 @@
 		(dnp no)
 		(uuid "b75ccd7d-57f8-49db-9779-ae1845c5007e")
 		(property "Reference" "D2"
-			(at 125.222 26.924 0)
+			(at 220.472 37.084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10702,7 +12152,7 @@
 			)
 		)
 		(property "Value" "PMEG4010CEH_115"
-			(at 120.396 22.606 0)
+			(at 215.646 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10712,7 +12162,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 120.65 25.4 0)
+			(at 215.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10723,7 +12173,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810121043_Nexperia-PMEG4010CEH-115_C193342.pdf"
-			(at 120.65 25.4 0)
+			(at 215.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10734,7 +12184,7 @@
 			)
 		)
 		(property "Description" "1 Independent 1A 40V 50uA@40V 570mV@1A 9A SOD-123F Schottky Diodes ROHS"
-			(at 120.65 25.4 0)
+			(at 215.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10745,7 +12195,7 @@
 			)
 		)
 		(property "LCSC" "C193342"
-			(at 120.65 25.4 0)
+			(at 215.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10756,7 +12206,7 @@
 			)
 		)
 		(property "Manufacturer" "Nexperia"
-			(at 120.65 25.4 0)
+			(at 215.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10767,7 +12217,7 @@
 			)
 		)
 		(property "Manufacturer Part" "PMEG4010CEH,115"
-			(at 120.65 25.4 0)
+			(at 215.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11063,87 +12513,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 96.52 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c4898038-d585-40ba-8ae7-c69cc28f4aaa")
-		(property "Reference" "TP7"
-			(at 99.06 46.2279 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PWR_IN"
-			(at 99.06 48.7679 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 101.6 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 96.52 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6ba77762-51f0-452c-9aac-ee199a98e19b")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "JLCImport:C3216X5R1E476MTJ00E")
-		(at 157.48 40.64 90)
+		(at 252.73 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11153,7 +12524,7 @@
 		(dnp no)
 		(uuid "c58d8336-2f86-4655-bee5-6e58a171c569")
 		(property "Reference" "C60"
-			(at 156.21 41.91 0)
+			(at 251.46 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11164,7 +12535,7 @@
 			)
 		)
 		(property "Value" "47uF 25V X5R"
-			(at 159.004 42.164 0)
+			(at 254.254 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11175,7 +12546,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 157.48 40.64 0)
+			(at 252.73 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11186,7 +12557,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-C3216X5R1E476MTJ00E_C76659.pdf"
-			(at 157.48 40.64 0)
+			(at 252.73 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11197,7 +12568,7 @@
 			)
 		)
 		(property "Description" "25V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 157.48 40.64 0)
+			(at 252.73 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11208,7 +12579,7 @@
 			)
 		)
 		(property "LCSC" "C76659"
-			(at 157.48 40.64 0)
+			(at 252.73 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11219,7 +12590,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 157.48 40.64 0)
+			(at 252.73 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11230,7 +12601,7 @@
 			)
 		)
 		(property "Manufacturer Part" "C3216X5R1E476MTJ00E"
-			(at 157.48 40.64 0)
+			(at 252.73 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11413,7 +12784,7 @@
 	)
 	(symbol
 		(lib_id "JLCImport:C3216X5R1E476MTJ00E")
-		(at 142.24 40.64 90)
+		(at 237.49 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11423,7 +12794,7 @@
 		(dnp no)
 		(uuid "ccce3e52-2814-436e-96b8-eea301854284")
 		(property "Reference" "C57"
-			(at 140.97 41.91 0)
+			(at 236.22 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11434,7 +12805,7 @@
 			)
 		)
 		(property "Value" "47uF 25V X5R"
-			(at 143.764 42.164 0)
+			(at 239.014 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11445,7 +12816,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 142.24 40.64 0)
+			(at 237.49 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11456,7 +12827,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-C3216X5R1E476MTJ00E_C76659.pdf"
-			(at 142.24 40.64 0)
+			(at 237.49 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11467,7 +12838,7 @@
 			)
 		)
 		(property "Description" "25V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 142.24 40.64 0)
+			(at 237.49 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11478,7 +12849,7 @@
 			)
 		)
 		(property "LCSC" "C76659"
-			(at 142.24 40.64 0)
+			(at 237.49 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11489,7 +12860,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 142.24 40.64 0)
+			(at 237.49 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11500,7 +12871,7 @@
 			)
 		)
 		(property "Manufacturer Part" "C3216X5R1E476MTJ00E"
-			(at 142.24 40.64 0)
+			(at 237.49 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11520,6 +12891,235 @@
 			(project "DrunkEarPhoneAdapter"
 				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
 					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:CL31B475KBHNNNE")
+		(at 64.77 57.15 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d293df4e-b2de-4578-ac21-d95e6e381b66")
+		(property "Reference" "C1"
+			(at 63.246 58.674 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7uF 50V"
+			(at 66.548 58.674 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 64.77 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31B475KBHNNNE_C51205.pdf"
+			(at 64.77 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 64.77 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C51205"
+			(at 64.77 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 64.77 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "CL31B475KBHNNNE"
+			(at 64.77 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6523dafb-8723-457d-8c6c-a75ee1a444c8")
+		)
+		(pin "1"
+			(uuid "c1d8ad5d-2316-4e3e-a3db-55139cb97534")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "CL05A105KA5NQNC_1")
+		(lib_id "JLCImport:CL05A105KA5NQNC")
+		(at 128.27 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de132b52-f81b-4ea2-8d57-9ad2e4b1936a")
+		(property "Reference" "C33"
+			(at 127 59.436 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1uF 25V"
+			(at 129.794 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "JLCImport:CL05A105KA5NQNC"
+			(at 128.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A105KA5NQNC_C52923.pdf"
+			(at 128.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 128.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 128.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 128.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "CL05A105KA5NQNC"
+			(at 128.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6326ae33-ba08-4b26-b12e-968a2dd760c7")
+		)
+		(pin "1"
+			(uuid "1314aea4-db54-4506-8d0e-685a7910859f")
+		)
+		(instances
+			(project "DrunkEarPhoneAdapter"
+				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -11830,123 +13430,8 @@
 		)
 	)
 	(symbol
-		(lib_id "JLCImport:0402WGF2202TCE")
-		(at 24.13 52.07 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e9fa8002-4343-46d8-8661-2a0e8f64a427")
-		(property "Reference" "R3"
-			(at 26.67 50.7999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22kΩ"
-			(at 26.67 53.3399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "JLCImport:0402WGF2202TCE"
-			(at 24.13 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF2202TCE_C25768.pdf"
-			(at 24.13 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+155℃ 22kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 24.13 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25768"
-			(at 24.13 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 24.13 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0402WGF2202TCE"
-			(at 24.13 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f2a61ae2-565c-498a-8e2e-e702bf8de483")
-		)
-		(pin "1"
-			(uuid "9dd850d3-746a-4e8a-bb97-f364dfb1ae9c")
-		)
-		(instances
-			(project "DrunkEarPhoneAdapter"
-				(path "/df940915-8af0-46f9-b18a-23d4684ae671/bea21a31-aee1-46f9-b13e-ece764487360"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "JLCImport:C3216X5R1E476MTJ00E")
-		(at 147.32 40.64 90)
+		(at 242.57 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11956,7 +13441,7 @@
 		(dnp no)
 		(uuid "f2333fcf-0193-4df5-9734-3d47f09a2d69")
 		(property "Reference" "C58"
-			(at 146.05 41.91 0)
+			(at 241.3 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11967,7 +13452,7 @@
 			)
 		)
 		(property "Value" "47uF 25V X5R"
-			(at 148.844 42.164 0)
+			(at 244.094 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11978,7 +13463,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 147.32 40.64 0)
+			(at 242.57 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11989,7 +13474,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-C3216X5R1E476MTJ00E_C76659.pdf"
-			(at 147.32 40.64 0)
+			(at 242.57 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12000,7 +13485,7 @@
 			)
 		)
 		(property "Description" "25V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 147.32 40.64 0)
+			(at 242.57 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12011,7 +13496,7 @@
 			)
 		)
 		(property "LCSC" "C76659"
-			(at 147.32 40.64 0)
+			(at 242.57 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12022,7 +13507,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 147.32 40.64 0)
+			(at 242.57 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12033,7 +13518,7 @@
 			)
 		)
 		(property "Manufacturer Part" "C3216X5R1E476MTJ00E"
-			(at 147.32 40.64 0)
+			(at 242.57 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
