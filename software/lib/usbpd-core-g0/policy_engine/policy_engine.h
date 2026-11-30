@@ -21,7 +21,7 @@ bool policy_engine_request_power(uint8_t port, uint32_t rdo);
 bool policy_engine_send_source_capabilities(uint8_t port);
 bool policy_engine_send_hard_reset_request(uint8_t port);
 bool policy_engine_exit_power_delivery(uint8_t port);
-bool policy_engine_resume_power_delivery(uint8_t port);
+bool policy_engine_resume_power_delivery(uint8_t port, bool power_role_swap);
 bool policy_engine_signal_fast_role_swap(uint8_t port);
 void policy_engine_get_port_status(uint8_t port, UsbPdPortStatus* status);
 

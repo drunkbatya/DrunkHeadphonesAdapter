@@ -159,7 +159,7 @@ bool usb_pd_request_power(uint8_t port, uint32_t rdo);
 bool usb_pd_send_source_capabilities(uint8_t port);
 bool usb_pd_send_hard_reset(uint8_t port);
 bool usb_pd_exit_power_delivery(uint8_t port);
-bool usb_pd_resume_power_delivery(uint8_t port);
+bool usb_pd_resume_power_delivery(uint8_t port, bool power_role_swap);
 
 bool usb_pd_signal_fast_role_swap(uint8_t port);
 

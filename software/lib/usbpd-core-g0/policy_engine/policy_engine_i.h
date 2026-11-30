@@ -202,6 +202,7 @@ typedef struct {
     uint8_t hard_reset_counter;
     uint8_t caps_counter;
     bool capabilities_soft_reset_sent;
+    bool resume_power_role_swap;
 } PolicyEngine;
 
 extern PolicyEngine policy_engines[USB_PD_PORT_COUNT];

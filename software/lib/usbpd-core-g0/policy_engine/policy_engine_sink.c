@@ -11,6 +11,7 @@ static uint32_t sink_state_startup(PolicyEngine* pe) {
 
 void policy_engine_sink_accept_source_capabilities(PolicyEngine* pe, PolicyEngineRxEvent* event) {
     pe->hard_reset_counter = 0U;
+    pe->resume_power_role_swap = false;
     pe->flags.pd_connected = 1U;
     policy_engine_adopt_spec_revision(
         pe, (UsbPdSpecRevision)POLICY_ENGINE_HEADER_SPEC_REVISION(pe->rx_header));
@@ -28,11 +29,14 @@ static uint32_t sink_state_wait_for_capabilities(PolicyEngine* pe, PolicyEngineR
         policy_engine_sink_accept_source_capabilities(pe, event);
     }
     if(policy_engine_timer_is_expired(pe, &pe->state_timer)) {
-        if(pe->capabilities_soft_reset_sent) {
-            pe->state = PolicyEngineStateHardReset;
-        } else {
+        if(!pe->capabilities_soft_reset_sent) {
             pe->capabilities_soft_reset_sent = true;
             pe->state = PolicyEngineStateSendSoftReset;
+        } else if(pe->resume_power_role_swap) {
+            pe->resume_power_role_swap = false;
+            pe->state = PolicyEngineStatePowerRoleSwapSend;
+        } else {
+            pe->state = PolicyEngineStateHardReset;
         }
         next_call_ms = POLICY_ENGINE_NEXT_CALL_NOW;
     }
@@ -437,6 +441,9 @@ static uint32_t sink_on_power_role_swap_accepted(PolicyEngine* pe, PolicyEngineR
 
 static uint32_t
     sink_state_power_role_swap_wait_response(PolicyEngine* pe, PolicyEngineRxEvent* event) {
+    const PolicyEngineState refused_state = (pe->power == PolicyEnginePowerExplicitContract) ?
+                                                PolicyEngineStateReady :
+                                                PolicyEngineStateHardReset;
     uint32_t next_call_ms = POLICY_ENGINE_NEXT_CALL_DEFAULT;
 
     if(*event == PolicyEngineRxEventMessage) {
@@ -446,18 +453,18 @@ static uint32_t
             break;
 
         case UsbPdControlMessageReject:
-            policy_engine_consume_message(pe, event, PolicyEngineStateReady);
+            policy_engine_consume_message(pe, event, refused_state);
             policy_engine_answer_request(
                 pe, UsbPdRequestPowerRoleSwap, UsbPdRequestResultRejected);
             break;
 
         case UsbPdControlMessageWait:
-            policy_engine_consume_message(pe, event, PolicyEngineStateReady);
+            policy_engine_consume_message(pe, event, refused_state);
             policy_engine_answer_request(pe, UsbPdRequestPowerRoleSwap, UsbPdRequestResultWait);
             break;
 
         case UsbPdControlMessageNotSupported:
-            policy_engine_consume_message(pe, event, PolicyEngineStateReady);
+            policy_engine_consume_message(pe, event, refused_state);
             policy_engine_answer_request(
                 pe, UsbPdRequestPowerRoleSwap, UsbPdRequestResultNotSupported);
             break;
@@ -469,7 +476,7 @@ static uint32_t
 
     if(policy_engine_timer_is_expired(pe, &pe->state_timer)) {
         policy_engine_answer_request(pe, UsbPdRequestPowerRoleSwap, UsbPdRequestResultNoResponse);
-        pe->state = PolicyEngineStateReady;
+        pe->state = refused_state;
         next_call_ms = POLICY_ENGINE_NEXT_CALL_NOW;
     }
     return next_call_ms;

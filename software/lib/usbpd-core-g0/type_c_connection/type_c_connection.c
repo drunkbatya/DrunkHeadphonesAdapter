@@ -444,12 +444,29 @@ static uint32_t
     return TYPE_C_CONNECTION_POLL_MS;
 }
 
+static bool type_c_connection_mode_allows_power_role(UsbPdPortMode mode, UsbPdPowerRole power_role) {
+    switch(mode) {
+    case UsbPdPortModeSink:
+        return power_role == UsbPdPowerRoleSink;
+    case UsbPdPortModeSource:
+        return power_role == UsbPdPowerRoleSource;
+    case UsbPdPortModeDualRole:
+    case UsbPdPortModeDualRoleTrySink:
+        return true;
+    default:
+        return false;
+    }
+}
+
 static void
     type_c_connection_apply_requests(TypeCConnection* connection, uint8_t port, uint32_t now) {
     if(connection->mode_change_pending) {
         connection->mode_change_pending = false;
         connection->mode = connection->requested_mode;
-        if(connection->state != TypeCConnectionStateErrorRecovery) {
+        const bool attachment_kept =
+            connection->attached &&
+            type_c_connection_mode_allows_power_role(connection->mode, connection->power_role);
+        if(!attachment_kept && (connection->state != TypeCConnectionStateErrorRecovery)) {
             if(connection->attached && (connection->mode != UsbPdPortModeDisabled)) {
                 type_c_connection_detach(connection, port);
                 type_c_connection_enter_state(

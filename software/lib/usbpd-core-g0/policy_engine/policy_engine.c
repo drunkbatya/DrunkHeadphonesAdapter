@@ -401,6 +401,7 @@ void policy_engine_reset_counters(PolicyEngine* pe) {
     pe->hard_reset_counter = 0u;
     pe->caps_counter = 0u;
     pe->capabilities_soft_reset_sent = false;
+    pe->resume_power_role_swap = false;
 }
 
 void policy_engine_reset_state_machine(PolicyEngine* pe) {

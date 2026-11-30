@@ -112,8 +112,8 @@ bool usb_pd_exit_power_delivery(uint8_t port) {
     return policy_engine_exit_power_delivery(port);
 }
 
-bool usb_pd_resume_power_delivery(uint8_t port) {
-    return policy_engine_resume_power_delivery(port);
+bool usb_pd_resume_power_delivery(uint8_t port, bool power_role_swap) {
+    return policy_engine_resume_power_delivery(port, power_role_swap);
 }
 
 bool usb_pd_signal_fast_role_swap(uint8_t port) {

@@ -444,10 +444,15 @@ static void usbc_policy_update_phone_mode(UsbcPolicy* policy) {
         return;
     }
     if(phone->attached) {
+        const UsbPdPortMode attached_mode = (phone->power_role == UsbPdPowerRoleSource) ?
+                                                UsbPdPortModeSource :
+                                                UsbPdPortModeSink;
         if((phone->power_role == UsbPdPowerRoleSink) && charger_ready) {
             policy->pending_actions |= UsbcPolicyActionPhonePowerRoleSwap;
         } else if((phone->power_role == UsbPdPowerRoleSource) && !charger_ready) {
             usbc_policy_set_phone_mode(policy, UsbPdPortModeSink);
+        } else if(attached_mode != policy->port_modes[UsbcPortPhone]) {
+            usbc_policy_set_phone_mode(policy, attached_mode);
         }
         return;
     }
@@ -996,8 +1001,10 @@ static void usbc_policy_on_event(void* context, uint8_t port, const UsbPdEvent* 
         policy_port->power_role = event->power_role;
         memset(&policy_port->contract, 0, sizeof(UsbPdContract));
         policy_port->pending_logs &= ~UsbcPolicyLogContract;
-        if((port == UsbcPortPhone) && (event->type == UsbPdEventTypeFastRoleSwapped)) {
-            policy->phone.fast_role_swap = false;
+        if(port == UsbcPortPhone) {
+            if(event->type == UsbPdEventTypeFastRoleSwapped) {
+                policy->phone.fast_role_swap = false;
+            }
             usbc_policy_update_phone_mode(policy);
         }
         break;
@@ -1392,17 +1399,19 @@ static void usbc_policy_take_trips(UsbcPolicy* policy) {
 
 static void usbc_policy_update_phone_power_delivery_idle(UsbcPolicy* policy) {
     const bool charger_ready = usbc_policy_is_charger_ready(policy);
+    const bool power_role_swap = usbc_policy_is_charger_safe5v(policy);
 
     if(!policy->phone_power_delivery_idle || (!charger_ready && !policy->usb_bypass)) {
         return;
     }
     FURI_LOG_I(
         TAG,
-        "Phone power delivery resume, charger %s, usb bypass %s",
+        "Phone power delivery resume, charger %s, usb bypass %s, power role swap %s",
         charger_ready ? "ready" : "not ready",
-        policy->usb_bypass ? "on" : "off");
+        policy->usb_bypass ? "on" : "off",
+        power_role_swap ? "allowed" : "not allowed");
     usbc_policy_set_phone_power_delivery_idle(policy, false);
-    if(!usb_pd_resume_power_delivery(UsbcPortPhone)) {
+    if(!usb_pd_resume_power_delivery(UsbcPortPhone, power_role_swap)) {
         FURI_LOG_W(TAG, "Phone power delivery resume rejected by PD stack");
     }
 }

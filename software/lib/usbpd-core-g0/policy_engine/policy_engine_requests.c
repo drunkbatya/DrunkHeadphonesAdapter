@@ -118,7 +118,7 @@ bool policy_engine_exit_power_delivery(uint8_t port) {
     return requests_start(pe, PolicyEngineStateSendSoftReset, UsbPdRequestSoftReset, false);
 }
 
-bool policy_engine_resume_power_delivery(uint8_t port) {
+bool policy_engine_resume_power_delivery(uint8_t port, bool power_role_swap) {
     PolicyEngine* pe = &policy_engines[port];
 
     if(!pe->connected || (pe->state != PolicyEngineStateSinkPowerDeliveryExited)) {
@@ -126,6 +126,9 @@ bool policy_engine_resume_power_delivery(uint8_t port) {
     }
     policy_engine_reset_counters(pe);
     policy_engine_reset_state_machine(pe);
+    pe->capabilities_soft_reset_sent = true;
+    pe->resume_power_role_swap = power_role_swap;
+    pe->state = PolicyEngineStateSendSoftReset;
     policy_engine_wakeup(port);
     return true;
 }
