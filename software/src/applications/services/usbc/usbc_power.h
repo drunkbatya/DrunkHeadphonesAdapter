@@ -23,6 +23,8 @@ void usbc_power_free(UsbcPower* power);
 
 void usbc_power_start(UsbcPower* power);
 
+void usbc_power_set_phone_low_power(UsbcPower* power, bool low_power);
+
 void usbc_power_set_attached(UsbcPower* power, UsbcPort port, bool attached);
 
 void usbc_power_set(UsbcPower* power, UsbcPort port, UsbPdPower state);

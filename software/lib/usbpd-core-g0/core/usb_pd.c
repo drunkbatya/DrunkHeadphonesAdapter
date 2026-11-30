@@ -108,6 +108,14 @@ bool usb_pd_send_hard_reset(uint8_t port) {
     return policy_engine_send_hard_reset_request(port);
 }
 
+bool usb_pd_exit_power_delivery(uint8_t port) {
+    return policy_engine_exit_power_delivery(port);
+}
+
+bool usb_pd_resume_power_delivery(uint8_t port) {
+    return policy_engine_resume_power_delivery(port);
+}
+
 bool usb_pd_signal_fast_role_swap(uint8_t port) {
     return policy_engine_signal_fast_role_swap(port);
 }

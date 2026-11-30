@@ -41,6 +41,7 @@ struct UsbcPower {
     void* context;
     UsbcPowerPort ports[UsbcPortCount];
     bool provider_blocked;
+    bool phone_low_power;
     bool fault_changed;
 };
 
@@ -73,6 +74,14 @@ static bool usbc_power_is_provider_closed(const UsbcPower* power) {
 }
 
 static Tcpp03Control usbc_power_get_control(const UsbcPower* power, UsbcPort i) {
+    if((i == UsbcPortPhone) && power->phone_low_power) {
+        const Tcpp03Control low_power = {
+            .power_mode = Tcpp03PowerModeLowPower,
+            .provider_switch_closed = false,
+            .vbus_discharge_enabled = false,
+        };
+        return low_power;
+    }
     const UsbcPowerPort* port = &power->ports[i];
     const bool provider_closed = (i == UsbcPortPhone) && !power->provider_blocked &&
                                  usbc_power_is_provider_closed(power);
@@ -361,6 +370,13 @@ void usbc_power_start(UsbcPower* power) {
     for(UsbcPort i = 0; i < UsbcPortCount; i++) {
         power->ports[i].started = true;
     }
+    usbc_power_apply(power);
+}
+
+void usbc_power_set_phone_low_power(UsbcPower* power, bool low_power) {
+    furi_check(power);
+
+    power->phone_low_power = low_power;
     usbc_power_apply(power);
 }
 

@@ -260,6 +260,9 @@ void policy_engine_drop_dpm_request(PolicyEngine* pe) {
     UsbPdEvent event;
 
     pe->dpm_request = PolicyEngineStateDisabled;
+    if(dpm_request != PolicyEngineStateDisabled) {
+        pe->power_delivery_exit_requested = false;
+    }
     if((dpm_request == PolicyEngineStateDisabled) || !answerable) {
         return;
     }
@@ -397,6 +400,7 @@ void policy_engine_reset_session(PolicyEngine* pe) {
 void policy_engine_reset_counters(PolicyEngine* pe) {
     pe->hard_reset_counter = 0u;
     pe->caps_counter = 0u;
+    pe->capabilities_soft_reset_sent = false;
 }
 
 void policy_engine_reset_state_machine(PolicyEngine* pe) {

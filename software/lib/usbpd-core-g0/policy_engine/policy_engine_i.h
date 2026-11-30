@@ -70,6 +70,7 @@ typedef enum {
     PolicyEngineStateGiveSinkCapExtended = 0x64U,
     PolicyEngineStateSinkGetPpsStatus = 0x65U,
     PolicyEngineStateSinkGetPpsStatusWaitResponse = 0x66U,
+    PolicyEngineStateSinkPowerDeliveryExited = 0x67U,
     PolicyEngineStateErrorRecovery = 0x92U,
     PolicyEngineStateDataRoleSwapEvaluate = 0x93U,
     PolicyEngineStateDataRoleSwapSend = 0x94U,
@@ -192,6 +193,7 @@ typedef struct {
     volatile PolicyEngineState dpm_request;
     UsbPdRequest dpm_request_id;
     bool dpm_request_answerable;
+    bool power_delivery_exit_requested;
     uint16_t rx_header;
     uint8_t* rx_message;
     volatile uint8_t rx_event_slot;
@@ -199,6 +201,7 @@ typedef struct {
     volatile uint8_t rx_slot_flags[2];
     uint8_t hard_reset_counter;
     uint8_t caps_counter;
+    bool capabilities_soft_reset_sent;
 } PolicyEngine;
 
 extern PolicyEngine policy_engines[USB_PD_PORT_COUNT];

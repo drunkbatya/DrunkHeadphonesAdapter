@@ -28,7 +28,12 @@ static uint32_t sink_state_wait_for_capabilities(PolicyEngine* pe, PolicyEngineR
         policy_engine_sink_accept_source_capabilities(pe, event);
     }
     if(policy_engine_timer_is_expired(pe, &pe->state_timer)) {
-        pe->state = PolicyEngineStateHardReset;
+        if(pe->capabilities_soft_reset_sent) {
+            pe->state = PolicyEngineStateHardReset;
+        } else {
+            pe->capabilities_soft_reset_sent = true;
+            pe->state = PolicyEngineStateSendSoftReset;
+        }
         next_call_ms = POLICY_ENGINE_NEXT_CALL_NOW;
     }
     return next_call_ms;
@@ -256,19 +261,40 @@ static uint32_t sink_state_soft_reset(PolicyEngine* pe) {
 }
 
 static uint32_t sink_state_send_soft_reset(PolicyEngine* pe) {
+    const bool exit_power_delivery = pe->power_delivery_exit_requested;
+    const PolicyEngineState next_state = exit_power_delivery ?
+                                             PolicyEngineStateSinkPowerDeliveryExited :
+                                             PolicyEngineStateSinkSendSoftResetWaitAccept;
+    ProtocolLayerTransmitResult result;
+
     if(pe->power == PolicyEnginePowerTransition) {
+        pe->power_delivery_exit_requested = false;
         pe->state = PolicyEngineStateHardReset;
         return POLICY_ENGINE_NEXT_CALL_NOW;
     }
-    if(policy_engine_send_control_message(
-           pe,
-           UsbPdControlMessageSoftReset,
-           PolicyEngineStateSinkSendSoftResetWaitAccept,
-           POLICY_ENGINE_MESSAGE_WITHIN_AMS) != ProtocolLayerTransmitResultAcknowledged) {
+    result = policy_engine_send_control_message(
+        pe, UsbPdControlMessageSoftReset, next_state, POLICY_ENGINE_MESSAGE_WITHIN_AMS);
+    if(result != ProtocolLayerTransmitResultAcknowledged) {
+        if(pe->state != PolicyEngineStateSendSoftReset) {
+            pe->power_delivery_exit_requested = false;
+        }
         return POLICY_ENGINE_NEXT_CALL_DEFAULT;
+    }
+    if(exit_power_delivery) {
+        protocol_layer_disable_receive(pe->port);
+        pe->power_delivery_exit_requested = false;
+        pe->current_ams = PolicyEngineAmsNone;
+        policy_engine_set_power_state(pe, PolicyEnginePowerDefault);
+        policy_engine_notify_type(pe, UsbPdEventTypePowerDeliveryExited);
+        return POLICY_ENGINE_NEXT_CALL_IDLE;
     }
     pe->current_ams = PolicyEngineAmsSoftReset;
     return policy_engine_start_sender_response_timer(pe);
+}
+
+static uint32_t sink_state_power_delivery_exited(PolicyEngine* pe, PolicyEngineRxEvent* event) {
+    policy_engine_consume_message(pe, event, PolicyEngineStateSinkPowerDeliveryExited);
+    return POLICY_ENGINE_NEXT_CALL_IDLE;
 }
 
 static uint32_t
@@ -546,6 +572,8 @@ uint32_t policy_engine_sink_run_state(PolicyEngine* pe, PolicyEngineRxEvent* eve
         return sink_state_send_soft_reset(pe);
     case PolicyEngineStateSinkSendSoftResetWaitAccept:
         return sink_state_send_soft_reset_wait_accept(pe, event);
+    case PolicyEngineStateSinkPowerDeliveryExited:
+        return sink_state_power_delivery_exited(pe, event);
     case PolicyEngineStateGetSourceCap:
         return sink_state_get_source_cap(pe);
     case PolicyEngineStateReady:

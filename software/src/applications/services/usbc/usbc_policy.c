@@ -37,7 +37,13 @@ typedef enum {
     UsbcPolicyActionPhoneHardReset = (1 << 5),
     UsbcPolicyActionPhonePowerRoleSwap = (1 << 6),
     UsbcPolicyActionChargerHardReset = (1 << 7),
+    UsbcPolicyActionPhonePowerDeliveryExit = (1 << 8),
 } UsbcPolicyAction;
+
+#define USBC_POLICY_PHONE_ACTIONS                                                  \
+    (UsbcPolicyActionPhoneSourceCapabilities | UsbcPolicyActionPhoneDataRoleSwap | \
+     UsbcPolicyActionPhoneSinkCapabilities | UsbcPolicyActionPhoneHardReset |      \
+     UsbcPolicyActionPhonePowerRoleSwap)
 
 typedef enum {
     UsbcPolicyCapabilitiesSource,
@@ -90,6 +96,7 @@ struct UsbcPolicy {
     bool usb_bypass;
     bool status_changed;
     volatile bool fast_role_swap_signalled;
+    bool phone_power_delivery_idle;
 };
 
 static const char* const usbc_policy_port_names[UsbcPortCount] = {
@@ -418,9 +425,7 @@ static void usbc_policy_reset_phone(UsbcPolicy* policy) {
     policy->phone.power_role_swap_refused = false;
     policy->phone.fast_role_swap = false;
     policy->pending_actions &=
-        ~(UsbcPolicyActionPhoneSourceCapabilities | UsbcPolicyActionPhoneDataRoleSwap |
-          UsbcPolicyActionPhoneSinkCapabilities | UsbcPolicyActionPhoneHardReset |
-          UsbcPolicyActionPhonePowerRoleSwap);
+        ~(USBC_POLICY_PHONE_ACTIONS | UsbcPolicyActionPhonePowerDeliveryExit);
 }
 
 static void usbc_policy_set_phone_mode(UsbcPolicy* policy, UsbPdPortMode mode) {
@@ -759,6 +764,15 @@ static void usbc_policy_update_phone_data_role(UsbcPolicy* policy) {
     }
 }
 
+static void usbc_policy_set_phone_power_delivery_idle(UsbcPolicy* policy, bool idle) {
+    if(policy->phone_power_delivery_idle == idle) {
+        return;
+    }
+    policy->phone_power_delivery_idle = idle;
+    policy->status_changed = true;
+    usbc_power_set_phone_low_power(policy->power, idle);
+}
+
 static void usbc_policy_on_attached(UsbcPolicy* policy, UsbcPort port, const UsbPdAttach* attach) {
     UsbcPolicyPort* policy_port = &policy->ports[port];
 
@@ -782,6 +796,9 @@ static void usbc_policy_on_detached(UsbcPolicy* policy, UsbcPort port) {
         usbc_policy_start_fast_role_swap(policy);
     }
     FURI_LOG_I(TAG, "%s detached", usbc_policy_port_names[port]);
+    if(port == UsbcPortPhone) {
+        usbc_policy_set_phone_power_delivery_idle(policy, false);
+    }
     memset(&policy->ports[port], 0, sizeof(UsbcPolicyPort));
     usbc_vbus_set_contract_voltage(policy->vbus, port, USBC_POLICY_SAFE5V_MV);
     usbc_power_set_attached(policy->power, port, false);
@@ -793,6 +810,7 @@ static void usbc_policy_on_detached(UsbcPolicy* policy, UsbcPort port) {
         policy->pending_actions &=
             ~(UsbcPolicyActionChargerPower | UsbcPolicyActionChargerSourceCapabilities |
               UsbcPolicyActionChargerHardReset);
+        policy->pending_actions |= UsbcPolicyActionPhonePowerDeliveryExit;
     }
     usbc_policy_update_phone_mode(policy);
 }
@@ -821,6 +839,7 @@ static void
     } else {
         usbc_policy_update_phone_data_role(policy);
         usbc_policy_update_phone_mode(policy);
+        policy->pending_actions |= UsbcPolicyActionPhonePowerDeliveryExit;
     }
 }
 
@@ -946,12 +965,21 @@ static void usbc_policy_on_event(void* context, uint8_t port, const UsbPdEvent* 
                 usbc_policy_start_fast_role_swap(policy);
             }
         } else {
+            usbc_policy_set_phone_power_delivery_idle(policy, false);
             policy->phone.fast_role_swap = false;
             usbc_policy_update_phone_mode(policy);
         }
         break;
     case UsbPdEventTypeSoftReset:
         FURI_LOG_I(TAG, "%s soft reset", port_name);
+        break;
+    case UsbPdEventTypePowerDeliveryExited:
+        FURI_LOG_I(TAG, "%s power delivery exited", port_name);
+        memset(&policy_port->contract, 0, sizeof(UsbPdContract));
+        policy_port->pending_logs &= ~UsbcPolicyLogContract;
+        if(port == UsbcPortPhone) {
+            usbc_policy_set_phone_power_delivery_idle(policy, true);
+        }
         break;
     case UsbPdEventTypePartnerNotPd:
         FURI_LOG_I(TAG, "%s partner is not PD capable", port_name);
@@ -979,6 +1007,7 @@ static void usbc_policy_on_event(void* context, uint8_t port, const UsbPdEvent* 
         policy_port->data_role = event->data_role;
         if(port == UsbcPortPhone) {
             usbc_policy_update_phone_data_role(policy);
+            policy->pending_actions |= UsbcPolicyActionPhonePowerDeliveryExit;
         }
         break;
     default:
@@ -1230,6 +1259,26 @@ static bool usbc_policy_run_phone_data_role_swap(UsbcPolicy* policy) {
     return usb_pd_request(UsbcPortPhone, UsbPdRequestDataRoleSwap);
 }
 
+static bool usbc_policy_run_phone_power_delivery_exit(UsbcPolicy* policy) {
+    const UsbcPolicyPort* phone = &policy->ports[UsbcPortPhone];
+
+    if(policy->ports[UsbcPortCharger].attached || policy->usb_bypass ||
+       (policy->port_modes[UsbcPortPhone] == UsbPdPortModeDisabled) || !phone->attached ||
+       (phone->power_role != UsbPdPowerRoleSink) || (phone->contract.rdo == 0) ||
+       (phone->data_role != usbc_policy_get_phone_target_data_role(policy)) ||
+       policy->phone.fast_role_swap || policy->fast_role_swap_signalled) {
+        return true;
+    }
+    if(policy->pending_actions & USBC_POLICY_PHONE_ACTIONS) {
+        return false;
+    }
+    if(!usb_pd_exit_power_delivery(UsbcPortPhone)) {
+        return false;
+    }
+    FURI_LOG_I(TAG, "Phone power delivery exit requested");
+    return true;
+}
+
 static bool usbc_policy_run_action(UsbcPolicy* policy, UsbcPolicyAction action) {
     switch(action) {
     case UsbcPolicyActionChargerPower:
@@ -1251,6 +1300,8 @@ static bool usbc_policy_run_action(UsbcPolicy* policy, UsbcPolicyAction action) 
         return usbc_policy_run_phone_power_role_swap(policy);
     case UsbcPolicyActionChargerHardReset:
         return !usbc_policy_is_charger_pd(policy) || usb_pd_send_hard_reset(UsbcPortCharger);
+    case UsbcPolicyActionPhonePowerDeliveryExit:
+        return usbc_policy_run_phone_power_delivery_exit(policy);
     }
     return true;
 }
@@ -1265,6 +1316,7 @@ static void usbc_policy_run_actions(UsbcPolicy* policy) {
         UsbcPolicyActionPhoneSinkCapabilities,
         UsbcPolicyActionChargerSourceCapabilities,
         UsbcPolicyActionPhoneSourceCapabilities,
+        UsbcPolicyActionPhonePowerDeliveryExit,
     };
 
     for(size_t i = 0; i < COUNT_OF(actions); i++) {
@@ -1338,9 +1390,27 @@ static void usbc_policy_take_trips(UsbcPolicy* policy) {
     }
 }
 
+static void usbc_policy_update_phone_power_delivery_idle(UsbcPolicy* policy) {
+    const bool charger_ready = usbc_policy_is_charger_ready(policy);
+
+    if(!policy->phone_power_delivery_idle || (!charger_ready && !policy->usb_bypass)) {
+        return;
+    }
+    FURI_LOG_I(
+        TAG,
+        "Phone power delivery resume, charger %s, usb bypass %s",
+        charger_ready ? "ready" : "not ready",
+        policy->usb_bypass ? "on" : "off");
+    usbc_policy_set_phone_power_delivery_idle(policy, false);
+    if(!usb_pd_resume_power_delivery(UsbcPortPhone)) {
+        FURI_LOG_W(TAG, "Phone power delivery resume rejected by PD stack");
+    }
+}
+
 uint32_t usbc_policy_process(UsbcPolicy* policy) {
     usbc_policy_take_trips(policy);
     usbc_policy_take_fast_role_swap_signal(policy);
+    usbc_policy_update_phone_power_delivery_idle(policy);
     if(policy->phone.source_on_pending) {
         usbc_policy_update_phone_power(policy);
     }
@@ -1376,6 +1446,7 @@ void usbc_policy_set_usb_bypass(UsbcPolicy* policy, bool usb_bypass) {
         "Phone target data role %s",
         usbc_policy_get_data_role_name(usbc_policy_get_phone_target_data_role(policy)));
     usbc_policy_update_phone_data_role(policy);
+    policy->pending_actions |= UsbcPolicyActionPhonePowerDeliveryExit;
 }
 
 bool usbc_policy_is_attached(const UsbcPolicy* policy, UsbcPort port) {

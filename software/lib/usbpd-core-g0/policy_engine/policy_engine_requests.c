@@ -104,6 +104,32 @@ bool policy_engine_send_source_capabilities(uint8_t port) {
     return false;
 }
 
+bool policy_engine_exit_power_delivery(uint8_t port) {
+    PolicyEngine* pe = &policy_engines[port];
+
+    if(policy_engine_is_busy(pe)) {
+        return false;
+    }
+    if((pe->power_role != UsbPdPowerRoleSink) ||
+       (pe->power != PolicyEnginePowerExplicitContract)) {
+        return false;
+    }
+    pe->power_delivery_exit_requested = true;
+    return requests_start(pe, PolicyEngineStateSendSoftReset, UsbPdRequestSoftReset, false);
+}
+
+bool policy_engine_resume_power_delivery(uint8_t port) {
+    PolicyEngine* pe = &policy_engines[port];
+
+    if(!pe->connected || (pe->state != PolicyEngineStateSinkPowerDeliveryExited)) {
+        return false;
+    }
+    policy_engine_reset_counters(pe);
+    policy_engine_reset_state_machine(pe);
+    policy_engine_wakeup(port);
+    return true;
+}
+
 bool policy_engine_send_hard_reset_request(uint8_t port) {
     PolicyEngine* pe = &policy_engines[port];
 
