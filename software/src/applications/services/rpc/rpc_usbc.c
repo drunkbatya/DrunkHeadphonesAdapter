@@ -59,6 +59,14 @@ static const adapter_UsbcVbusLevel rpc_usbc_vbus_levels[] = {
     [UsbPdVbusLevelAboveSafe5V] = adapter_UsbcVbusLevel_USBC_VBUS_LEVEL_ABOVE_SAFE_5V,
 };
 
+static const adapter_UsbcTcpp03PowerMode rpc_usbc_tcpp03_power_modes[] = {
+    [UsbcTcpp03PowerModeUnknown] = adapter_UsbcTcpp03PowerMode_USBC_TCPP03_POWER_MODE_UNKNOWN,
+    [UsbcTcpp03PowerModeOff] = adapter_UsbcTcpp03PowerMode_USBC_TCPP03_POWER_MODE_OFF,
+    [UsbcTcpp03PowerModeHibernate] = adapter_UsbcTcpp03PowerMode_USBC_TCPP03_POWER_MODE_HIBERNATE,
+    [UsbcTcpp03PowerModeLowPower] = adapter_UsbcTcpp03PowerMode_USBC_TCPP03_POWER_MODE_LOW_POWER,
+    [UsbcTcpp03PowerModeNormal] = adapter_UsbcTcpp03PowerMode_USBC_TCPP03_POWER_MODE_NORMAL,
+};
+
 static pb_size_t
     rpc_usbc_copy_capabilities(uint32_t* pdos, const UsbPdCapabilities* capabilities) {
     memcpy(pdos, capabilities->objects, capabilities->count * sizeof(capabilities->objects[0]));
@@ -74,8 +82,11 @@ static void rpc_usbc_fill_port(
     port_status->power_role = rpc_usbc_power_roles[usbc_port_status->power_role];
     port_status->data_role = rpc_usbc_data_roles[usbc_port_status->data_role];
     port_status->cc_pin = rpc_usbc_cc_pins[usbc_port_status->cc_pin];
-    port_status->partner_rp_current = rpc_usbc_rp_currents[usbc_port_status->partner_rp_current];
-    port_status->spec_revision = rpc_usbc_spec_revisions[usbc_port_status->spec_revision];
+    port_status->rp_current = rpc_usbc_rp_currents[usbc_port_status->rp_current];
+    port_status->spec_revision =
+        usbc_port_status->spec_revision_negotiated ?
+            rpc_usbc_spec_revisions[usbc_port_status->spec_revision] :
+            adapter_UsbcSpecRevision_USBC_SPEC_REVISION_UNSPECIFIED;
     port_status->vbus_level = rpc_usbc_vbus_levels[usbc_port_status->vbus_level];
     port_status->contract_pdo = usbc_port_status->contract.pdo;
     port_status->contract_rdo = usbc_port_status->contract.rdo;
@@ -86,6 +97,10 @@ static void rpc_usbc_fill_port(
     port_status->offer_count =
         rpc_usbc_copy_capabilities(port_status->offer, &usbc_port_status->offer);
     port_status->tcpp03_faulted = usbc_port_status->tcpp03_faulted;
+    port_status->tcpp03_power_mode =
+        rpc_usbc_tcpp03_power_modes[usbc_port_status->tcpp03.power_mode];
+    port_status->tcpp03_provider_switch_closed = usbc_port_status->tcpp03.provider_switch_closed;
+    port_status->tcpp03_vbus_discharge_enabled = usbc_port_status->tcpp03.vbus_discharge_enabled;
 }
 
 static void rpc_usbc_handle_usbc_status(const adapter_RpcRequest* request, void* context) {

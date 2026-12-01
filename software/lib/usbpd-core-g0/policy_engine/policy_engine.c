@@ -128,6 +128,7 @@ void policy_engine_get_port_status(uint8_t port, UsbPdPortStatus* status) {
     status->data_role = pe->data_role;
     status->vconn_source = pe->vconn_source;
     status->spec_revision = pe->spec_revision;
+    status->spec_revision_negotiated = pe->spec_revision_negotiated;
     status->pin = pe->pin;
     status->contract.pdo = pe->contract_pdo;
     status->contract.rdo = pe->rdo;
@@ -380,6 +381,7 @@ void policy_engine_reset_after_hard_reset(PolicyEngine* pe) {
     pe->data_role = data_role;
 
     pe->spec_revision = pe->config.spec_revision;
+    pe->spec_revision_negotiated = false;
     protocol_layer_reset(pe->port);
     policy_engine_set_hard_reset_in_progress(pe, false);
 }
@@ -401,7 +403,6 @@ void policy_engine_reset_counters(PolicyEngine* pe) {
     pe->hard_reset_counter = 0u;
     pe->caps_counter = 0u;
     pe->capabilities_soft_reset_sent = false;
-    pe->resume_power_role_swap = false;
 }
 
 void policy_engine_reset_state_machine(PolicyEngine* pe) {
@@ -418,9 +419,11 @@ void policy_engine_reset_state_machine(PolicyEngine* pe) {
 }
 
 void policy_engine_adopt_spec_revision(PolicyEngine* pe, UsbPdSpecRevision spec_revision) {
-    if(((spec_revision == UsbPdSpecRevision2) || (spec_revision == UsbPdSpecRevision3)) &&
-       (spec_revision < pe->spec_revision)) {
-        pe->spec_revision = spec_revision;
+    if((spec_revision == UsbPdSpecRevision2) || (spec_revision == UsbPdSpecRevision3)) {
+        if(spec_revision < pe->spec_revision) {
+            pe->spec_revision = spec_revision;
+        }
+        pe->spec_revision_negotiated = true;
     }
     protocol_layer_set_header_spec_revision(pe->port, pe->spec_revision);
 }

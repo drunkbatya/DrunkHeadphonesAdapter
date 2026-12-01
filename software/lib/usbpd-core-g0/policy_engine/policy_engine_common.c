@@ -237,26 +237,31 @@ static uint32_t common_data_role_swap_send(PolicyEngine* pe) {
 }
 
 static uint32_t common_data_role_swap_wait_response(PolicyEngine* pe, PolicyEngineRxEvent* event) {
+    const PolicyEngineState done_state =
+        ((pe->power_role == UsbPdPowerRoleSink) && (pe->power != PolicyEnginePowerExplicitContract)) ?
+            PolicyEngineStateSinkExitPowerDelivery :
+            PolicyEngineStateReady;
+
     if(*event != PolicyEngineRxEventNone) {
         switch(policy_engine_get_control_message(pe)) {
         case UsbPdControlMessageAccept:
             policy_engine_swap_data_role(pe);
-            policy_engine_consume_message(pe, event, PolicyEngineStateReady);
+            policy_engine_consume_message(pe, event, done_state);
             policy_engine_answer_request(pe, UsbPdRequestDataRoleSwap, UsbPdRequestResultAccepted);
             break;
 
         case UsbPdControlMessageReject:
-            policy_engine_consume_message(pe, event, PolicyEngineStateReady);
+            policy_engine_consume_message(pe, event, done_state);
             policy_engine_answer_request(pe, UsbPdRequestDataRoleSwap, UsbPdRequestResultRejected);
             break;
 
         case UsbPdControlMessageWait:
-            policy_engine_consume_message(pe, event, PolicyEngineStateReady);
+            policy_engine_consume_message(pe, event, done_state);
             policy_engine_answer_request(pe, UsbPdRequestDataRoleSwap, UsbPdRequestResultWait);
             break;
 
         case UsbPdControlMessageNotSupported:
-            policy_engine_consume_message(pe, event, PolicyEngineStateReady);
+            policy_engine_consume_message(pe, event, done_state);
             policy_engine_answer_request(
                 pe, UsbPdRequestDataRoleSwap, UsbPdRequestResultNotSupported);
             break;
@@ -266,7 +271,7 @@ static uint32_t common_data_role_swap_wait_response(PolicyEngine* pe, PolicyEngi
         }
     }
     if(policy_engine_timer_is_expired(pe, &pe->state_timer)) {
-        pe->state = PolicyEngineStateReady;
+        pe->state = done_state;
         policy_engine_answer_request(pe, UsbPdRequestDataRoleSwap, UsbPdRequestResultNoResponse);
         return POLICY_ENGINE_NEXT_CALL_NOW;
     }

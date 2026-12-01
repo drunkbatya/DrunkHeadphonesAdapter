@@ -81,6 +81,7 @@ typedef struct {
     bool power_role_swap_refused;
     uint32_t power_role_swap_retry_tick;
     uint32_t data_role_swap_retry_tick;
+    bool data_role_swap_without_contract_sent;
     bool fast_role_swap;
 } UsbcPolicyPhone;
 
@@ -423,6 +424,7 @@ static void usbc_policy_reset_phone(UsbcPolicy* policy) {
     policy->phone.power_pending = false;
     policy->phone.source_on_pending = false;
     policy->phone.power_role_swap_refused = false;
+    policy->phone.data_role_swap_without_contract_sent = false;
     policy->phone.fast_role_swap = false;
     policy->pending_actions &=
         ~(USBC_POLICY_PHONE_ACTIONS | UsbcPolicyActionPhonePowerDeliveryExit);
@@ -828,6 +830,9 @@ static void
     policy_port->contract = *contract;
     policy_port->pending_logs |= UsbcPolicyLogContract;
     usbc_vbus_set_contract_voltage(policy->vbus, port, voltage_mv);
+    if(port == UsbcPortPhone) {
+        policy->phone.data_role_swap_without_contract_sent = false;
+    }
     if(port == UsbcPortCharger) {
         if(usbc_policy_is_phone_sink(policy)) {
             usbc_vbus_set_contract_voltage(policy->vbus, UsbcPortPhone, voltage_mv);
@@ -1148,6 +1153,30 @@ static UsbPdAnswer usbc_policy_evaluate_vconn_swap(void* context, uint8_t port) 
     return UsbPdAnswerReject;
 }
 
+static bool usbc_policy_is_phone_data_role_swap_without_contract_needed(const UsbcPolicy* policy) {
+    return policy->ports[UsbcPortPhone].attached &&
+           (policy->ports[UsbcPortPhone].data_role !=
+            usbc_policy_get_phone_target_data_role(policy)) &&
+           !policy->phone.data_role_swap_without_contract_sent;
+}
+
+static UsbPdMissingCapabilitiesAction
+    usbc_policy_evaluate_missing_source_capabilities(void* context, uint8_t port) {
+    UsbcPolicy* policy = context;
+
+    if(port != UsbcPortPhone) {
+        return UsbPdMissingCapabilitiesActionHardReset;
+    }
+    if(usbc_policy_is_charger_safe5v(policy)) {
+        return UsbPdMissingCapabilitiesActionPowerRoleSwap;
+    }
+    if(usbc_policy_is_phone_data_role_swap_without_contract_needed(policy)) {
+        policy->phone.data_role_swap_without_contract_sent = true;
+        return UsbPdMissingCapabilitiesActionDataRoleSwap;
+    }
+    return UsbPdMissingCapabilitiesActionExitPowerDelivery;
+}
+
 static void usbc_policy_set_phone_power(UsbcPolicy* policy, UsbPdPower power) {
     switch(power) {
     case UsbPdPowerSourceOn:
@@ -1219,6 +1248,7 @@ static const UsbPdCallbacks usbc_policy_pd_callbacks = {
     .evaluate_power_role_swap = usbc_policy_evaluate_power_role_swap,
     .evaluate_data_role_swap = usbc_policy_evaluate_data_role_swap,
     .evaluate_vconn_swap = usbc_policy_evaluate_vconn_swap,
+    .evaluate_missing_source_capabilities = usbc_policy_evaluate_missing_source_capabilities,
     .set_power = usbc_policy_set_power,
     .set_vconn = usbc_policy_set_vconn,
     .wakeup = usbc_policy_wakeup,
@@ -1398,20 +1428,19 @@ static void usbc_policy_take_trips(UsbcPolicy* policy) {
 }
 
 static void usbc_policy_update_phone_power_delivery_idle(UsbcPolicy* policy) {
-    const bool charger_ready = usbc_policy_is_charger_ready(policy);
-    const bool power_role_swap = usbc_policy_is_charger_safe5v(policy);
+    const bool charger_safe5v = usbc_policy_is_charger_safe5v(policy);
+    const bool data_role_swap = usbc_policy_is_phone_data_role_swap_without_contract_needed(policy);
 
-    if(!policy->phone_power_delivery_idle || (!charger_ready && !policy->usb_bypass)) {
+    if(!policy->phone_power_delivery_idle || (!charger_safe5v && !data_role_swap)) {
         return;
     }
     FURI_LOG_I(
         TAG,
-        "Phone power delivery resume, charger %s, usb bypass %s, power role swap %s",
-        charger_ready ? "ready" : "not ready",
-        policy->usb_bypass ? "on" : "off",
-        power_role_swap ? "allowed" : "not allowed");
+        "Phone power delivery resume, charger %s, data role swap %s",
+        charger_safe5v ? "safe5v" : "not safe5v",
+        data_role_swap ? "needed" : "not needed");
     usbc_policy_set_phone_power_delivery_idle(policy, false);
-    if(!usb_pd_resume_power_delivery(UsbcPortPhone, power_role_swap)) {
+    if(!usb_pd_resume_power_delivery(UsbcPortPhone)) {
         FURI_LOG_W(TAG, "Phone power delivery resume rejected by PD stack");
     }
 }
@@ -1450,6 +1479,7 @@ void usbc_policy_set_usb_bypass(UsbcPolicy* policy, bool usb_bypass) {
         return;
     }
     policy->usb_bypass = usb_bypass;
+    policy->phone.data_role_swap_without_contract_sent = false;
     FURI_LOG_I(
         TAG,
         "Phone target data role %s",
@@ -1481,13 +1511,24 @@ void usbc_policy_fill_status(UsbcPolicy* policy, UsbcStatus* status) {
         port_status->power_role = policy_port->power_role;
         port_status->data_role = policy_port->data_role;
         port_status->cc_pin = pd_status.pin;
-        port_status->partner_rp_current = policy_port->partner_rp_current;
+        port_status->rp_current = (policy_port->power_role == UsbPdPowerRoleSource) ?
+                                      usbc_policy_port_configs[i].rp_current :
+                                      policy_port->partner_rp_current;
         port_status->spec_revision = pd_status.spec_revision;
+        port_status->spec_revision_negotiated = pd_status.spec_revision_negotiated;
         port_status->vbus_level = usbc_vbus_get_level(policy->vbus, i);
         port_status->contract = policy_port->contract;
-        port_status->partner_source_capabilities = policy_port->partner_source_capabilities;
-        port_status->partner_sink_capabilities = policy_port->partner_sink_capabilities;
-        port_status->offer = *usbc_policy_get_port_offer(policy, i);
+        memset(&port_status->partner_source_capabilities, 0, sizeof(UsbPdCapabilities));
+        memset(&port_status->partner_sink_capabilities, 0, sizeof(UsbPdCapabilities));
+        memset(&port_status->offer, 0, sizeof(UsbPdCapabilities));
+        if(pd_status.spec_revision_negotiated) {
+            port_status->partner_source_capabilities = policy_port->partner_source_capabilities;
+            port_status->partner_sink_capabilities = policy_port->partner_sink_capabilities;
+            if(policy_port->power_role == UsbPdPowerRoleSource) {
+                port_status->offer = *usbc_policy_get_port_offer(policy, i);
+            }
+        }
         port_status->tcpp03_faulted = usbc_power_is_faulted(policy->power, i);
+        usbc_power_get_tcpp03_state(policy->power, i, &port_status->tcpp03);
     }
 }

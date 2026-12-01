@@ -10,6 +10,7 @@ void policy_engine_role_enter_startup(
     protocol_layer_set_header(pe->port, power_role, data_role, pe->config.spec_revision);
     pe->data_role = data_role;
     pe->spec_revision = pe->config.spec_revision;
+    pe->spec_revision_negotiated = false;
     protocol_layer_reset(pe->port);
     pe->state = startup_state;
 }

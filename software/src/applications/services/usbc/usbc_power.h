@@ -5,6 +5,7 @@
 
 #include <usb_pd.h>
 
+#include <applications/services/usbc/usbc.h>
 #include <applications/services/usbc/usbc_port.h>
 #include <applications/services/usbc/usbc_vbus.h>
 
@@ -39,7 +40,9 @@ bool usbc_power_take_trip(UsbcPower* power, UsbcPort port);
 
 bool usbc_power_is_faulted(UsbcPower* power, UsbcPort port);
 
-bool usbc_power_take_fault_change(UsbcPower* power);
+void usbc_power_get_tcpp03_state(UsbcPower* power, UsbcPort port, UsbcTcpp03State* state);
+
+bool usbc_power_take_status_change(UsbcPower* power);
 
 #ifdef __cplusplus
 }

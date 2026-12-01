@@ -71,6 +71,7 @@ typedef enum {
     PolicyEngineStateSinkGetPpsStatus = 0x65U,
     PolicyEngineStateSinkGetPpsStatusWaitResponse = 0x66U,
     PolicyEngineStateSinkPowerDeliveryExited = 0x67U,
+    PolicyEngineStateSinkExitPowerDelivery = 0x68U,
     PolicyEngineStateErrorRecovery = 0x92U,
     PolicyEngineStateDataRoleSwapEvaluate = 0x93U,
     PolicyEngineStateDataRoleSwapSend = 0x94U,
@@ -164,6 +165,7 @@ typedef struct {
     UsbPdPowerRole power_role;
     UsbPdDataRole data_role;
     UsbPdSpecRevision spec_revision;
+    bool spec_revision_negotiated;
     UsbPdCcPin pin;
     bool vconn_source;
     bool sourcing_vbus;
@@ -202,7 +204,6 @@ typedef struct {
     uint8_t hard_reset_counter;
     uint8_t caps_counter;
     bool capabilities_soft_reset_sent;
-    bool resume_power_role_swap;
 } PolicyEngine;
 
 extern PolicyEngine policy_engines[USB_PD_PORT_COUNT];

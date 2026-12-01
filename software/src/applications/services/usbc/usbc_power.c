@@ -5,6 +5,8 @@
 
 #include <drivers/tcpp03.h>
 
+#include <string.h>
+
 #define TAG "UsbcPower"
 
 #define USBC_POWER_I2C_ATTEMPTS       3
@@ -33,6 +35,8 @@ typedef struct {
     uint32_t trip_window_start_tick;
     UsbPdPower state;
     Tcpp03Control written;
+    bool acknowledged_known;
+    Tcpp03Control acknowledged;
 } UsbcPowerPort;
 
 struct UsbcPower {
@@ -42,7 +46,7 @@ struct UsbcPower {
     UsbcPowerPort ports[UsbcPortCount];
     bool provider_blocked;
     bool phone_low_power;
-    bool fault_changed;
+    bool status_changed;
 };
 
 static const uint8_t usbc_power_addresses[UsbcPortCount] = {
@@ -59,6 +63,12 @@ static const char* const usbc_power_mode_names[] = {
     [Tcpp03PowerModeHibernate] = "Hibernate",
     [Tcpp03PowerModeLowPower] = "LowPower",
     [Tcpp03PowerModeNormal] = "Normal",
+};
+
+static const UsbcTcpp03PowerMode usbc_power_status_modes[] = {
+    [Tcpp03PowerModeHibernate] = UsbcTcpp03PowerModeHibernate,
+    [Tcpp03PowerModeLowPower] = UsbcTcpp03PowerModeLowPower,
+    [Tcpp03PowerModeNormal] = UsbcTcpp03PowerModeNormal,
 };
 
 static bool usbc_power_is_sourcing(const UsbcPowerPort* port) {
@@ -152,6 +162,22 @@ static bool usbc_power_read_flags(UsbcPort i, uint8_t* flags) {
     return false;
 }
 
+static bool usbc_power_read_ack(UsbcPort i, Tcpp03Control* ack) {
+    for(size_t attempt = 0; attempt < USBC_POWER_I2C_ATTEMPTS; attempt++) {
+        if(attempt > 0) {
+            furi_delay_ms(USBC_POWER_I2C_RETRY_DELAY_MS);
+        }
+        furi_hal_i2c_acquire(&furi_hal_i2c_handle_internal);
+        const bool success =
+            tcpp03_read_ack(&furi_hal_i2c_handle_internal, usbc_power_addresses[i], ack);
+        furi_hal_i2c_release(&furi_hal_i2c_handle_internal);
+        if(success) {
+            return true;
+        }
+    }
+    return false;
+}
+
 static void usbc_power_log_control(UsbcPort i, const Tcpp03Control* control) {
     FURI_LOG_I(
         TAG,
@@ -164,7 +190,7 @@ static void usbc_power_log_control(UsbcPort i, const Tcpp03Control* control) {
 
 static void usbc_power_set_faulted(UsbcPower* power, UsbcPort i) {
     power->ports[i].faulted = true;
-    power->fault_changed = true;
+    power->status_changed = true;
     if(i == UsbcPortPhone) {
         furi_hal_gpio_write(&gpio_tcpp03_phone_en, false);
     }
@@ -196,6 +222,24 @@ static void
             USBC_POWER_FAULT_TIMEOUT_MS);
         port->write_failing = false;
         usbc_power_set_faulted(power, i);
+    }
+}
+
+static void usbc_power_update_acknowledged(UsbcPower* power, UsbcPort i) {
+    UsbcPowerPort* port = &power->ports[i];
+    Tcpp03Control acknowledged;
+    const bool known = usbc_power_read_ack(i, &acknowledged);
+
+    if(!known) {
+        FURI_LOG_E(TAG, "TCPP03 0x%02X ack read failed", usbc_power_addresses[i] >> 1);
+    }
+    if((known != port->acknowledged_known) ||
+       (known && !usbc_power_is_control_equal(&acknowledged, &port->acknowledged))) {
+        power->status_changed = true;
+    }
+    port->acknowledged_known = known;
+    if(known) {
+        port->acknowledged = acknowledged;
     }
 }
 
@@ -232,6 +276,7 @@ static void usbc_power_apply(UsbcPower* power) {
         port->written = control;
         port->rewrite_pending = false;
         usbc_power_log_control(i, &control);
+        usbc_power_update_acknowledged(power, i);
         if(port->ocp_recovery_pending && usbc_power_is_ocp_recovery_word(&control)) {
             FURI_LOG_I(
                 TAG, "TCPP03 0x%02X OCP recovery word written", usbc_power_addresses[i] >> 1);
@@ -296,6 +341,7 @@ static void usbc_power_check_flags(UsbcPower* power, UsbcPort i) {
         usbc_power_set_faulted(power, i);
         return;
     }
+    usbc_power_update_acknowledged(power, i);
     if(flags & USBC_POWER_TRIP_FLAGS) {
         FURI_LOG_E(
             TAG, "TCPP03 0x%02X tripped, flags 0x%02X", usbc_power_addresses[i] >> 1, flags);
@@ -348,6 +394,7 @@ UsbcPower*
             continue;
         }
         usbc_power_log_control(i, &port->written);
+        usbc_power_update_acknowledged(power, i);
     }
 
     furi_hal_gpio_add_int_callback(
@@ -445,8 +492,27 @@ bool usbc_power_is_faulted(UsbcPower* power, UsbcPort port) {
     return power->ports[port].faulted;
 }
 
-bool usbc_power_take_fault_change(UsbcPower* power) {
-    const bool fault_changed = power->fault_changed;
-    power->fault_changed = false;
-    return fault_changed;
+void usbc_power_get_tcpp03_state(UsbcPower* power, UsbcPort port, UsbcTcpp03State* state) {
+    furi_check(port < UsbcPortCount);
+    furi_check(state);
+    const UsbcPowerPort* power_port = &power->ports[port];
+
+    memset(state, 0, sizeof(UsbcTcpp03State));
+    if((port == UsbcPortPhone) && power_port->faulted) {
+        state->power_mode = UsbcTcpp03PowerModeOff;
+        return;
+    }
+    if(!power_port->acknowledged_known) {
+        state->power_mode = UsbcTcpp03PowerModeUnknown;
+        return;
+    }
+    state->power_mode = usbc_power_status_modes[power_port->acknowledged.power_mode];
+    state->provider_switch_closed = power_port->acknowledged.provider_switch_closed;
+    state->vbus_discharge_enabled = power_port->acknowledged.vbus_discharge_enabled;
+}
+
+bool usbc_power_take_status_change(UsbcPower* power) {
+    const bool status_changed = power->status_changed;
+    power->status_changed = false;
+    return status_changed;
 }

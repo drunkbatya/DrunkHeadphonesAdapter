@@ -11,13 +11,39 @@ static uint32_t sink_state_startup(PolicyEngine* pe) {
 
 void policy_engine_sink_accept_source_capabilities(PolicyEngine* pe, PolicyEngineRxEvent* event) {
     pe->hard_reset_counter = 0U;
-    pe->resume_power_role_swap = false;
     pe->flags.pd_connected = 1U;
     policy_engine_adopt_spec_revision(
         pe, (UsbPdSpecRevision)POLICY_ENGINE_HEADER_SPEC_REVISION(pe->rx_header));
     policy_engine_store_source_capabilities(pe);
     pe->current_ams = PolicyEngineAmsPowerNegotiation;
     policy_engine_consume_message(pe, event, PolicyEngineStateSinkEvaluateCapability);
+}
+
+static void sink_enter_power_delivery_exited(PolicyEngine* pe) {
+    protocol_layer_disable_receive(pe->port);
+    pe->power_delivery_exit_requested = false;
+    pe->spec_revision_negotiated = false;
+    pe->current_ams = PolicyEngineAmsNone;
+    pe->state = PolicyEngineStateSinkPowerDeliveryExited;
+    policy_engine_set_power_state(pe, PolicyEnginePowerDefault);
+    policy_engine_notify_type(pe, UsbPdEventTypePowerDeliveryExited);
+}
+
+static uint32_t sink_on_missing_source_capabilities(PolicyEngine* pe) {
+    switch(pe->callbacks->evaluate_missing_source_capabilities(pe->context, pe->port)) {
+    case UsbPdMissingCapabilitiesActionPowerRoleSwap:
+        pe->state = PolicyEngineStatePowerRoleSwapSend;
+        return POLICY_ENGINE_NEXT_CALL_NOW;
+    case UsbPdMissingCapabilitiesActionDataRoleSwap:
+        pe->state = PolicyEngineStateDataRoleSwapSend;
+        return POLICY_ENGINE_NEXT_CALL_NOW;
+    case UsbPdMissingCapabilitiesActionExitPowerDelivery:
+        sink_enter_power_delivery_exited(pe);
+        return POLICY_ENGINE_NEXT_CALL_IDLE;
+    default:
+        pe->state = PolicyEngineStateHardReset;
+        return POLICY_ENGINE_NEXT_CALL_NOW;
+    }
 }
 
 static uint32_t sink_state_wait_for_capabilities(PolicyEngine* pe, PolicyEngineRxEvent* event) {
@@ -28,16 +54,13 @@ static uint32_t sink_state_wait_for_capabilities(PolicyEngine* pe, PolicyEngineR
        policy_engine_is_data_message(pe, UsbPdDataMessageSourceCapabilities)) {
         policy_engine_sink_accept_source_capabilities(pe, event);
     }
-    if(policy_engine_timer_is_expired(pe, &pe->state_timer)) {
-        if(!pe->capabilities_soft_reset_sent) {
-            pe->capabilities_soft_reset_sent = true;
-            pe->state = PolicyEngineStateSendSoftReset;
-        } else if(pe->resume_power_role_swap) {
-            pe->resume_power_role_swap = false;
-            pe->state = PolicyEngineStatePowerRoleSwapSend;
-        } else {
-            pe->state = PolicyEngineStateHardReset;
+    if((pe->state == PolicyEngineStateSinkWaitForCapabilities) &&
+       policy_engine_timer_is_expired(pe, &pe->state_timer)) {
+        if(pe->capabilities_soft_reset_sent) {
+            return sink_on_missing_source_capabilities(pe);
         }
+        pe->capabilities_soft_reset_sent = true;
+        pe->state = PolicyEngineStateSendSoftReset;
         next_call_ms = POLICY_ENGINE_NEXT_CALL_NOW;
     }
     return next_call_ms;
@@ -285,11 +308,7 @@ static uint32_t sink_state_send_soft_reset(PolicyEngine* pe) {
         return POLICY_ENGINE_NEXT_CALL_DEFAULT;
     }
     if(exit_power_delivery) {
-        protocol_layer_disable_receive(pe->port);
-        pe->power_delivery_exit_requested = false;
-        pe->current_ams = PolicyEngineAmsNone;
-        policy_engine_set_power_state(pe, PolicyEnginePowerDefault);
-        policy_engine_notify_type(pe, UsbPdEventTypePowerDeliveryExited);
+        sink_enter_power_delivery_exited(pe);
         return POLICY_ENGINE_NEXT_CALL_IDLE;
     }
     pe->current_ams = PolicyEngineAmsSoftReset;
@@ -581,6 +600,9 @@ uint32_t policy_engine_sink_run_state(PolicyEngine* pe, PolicyEngineRxEvent* eve
         return sink_state_send_soft_reset_wait_accept(pe, event);
     case PolicyEngineStateSinkPowerDeliveryExited:
         return sink_state_power_delivery_exited(pe, event);
+    case PolicyEngineStateSinkExitPowerDelivery:
+        sink_enter_power_delivery_exited(pe);
+        return POLICY_ENGINE_NEXT_CALL_IDLE;
     case PolicyEngineStateGetSourceCap:
         return sink_state_get_source_cap(pe);
     case PolicyEngineStateReady:

@@ -51,6 +51,13 @@ typedef enum {
 } UsbPdAnswer;
 
 typedef enum {
+    UsbPdMissingCapabilitiesActionHardReset,
+    UsbPdMissingCapabilitiesActionPowerRoleSwap,
+    UsbPdMissingCapabilitiesActionDataRoleSwap,
+    UsbPdMissingCapabilitiesActionExitPowerDelivery,
+} UsbPdMissingCapabilitiesAction;
+
+typedef enum {
     UsbPdPdoTypeFixed,
     UsbPdPdoTypeBattery,
     UsbPdPdoTypeVariable,

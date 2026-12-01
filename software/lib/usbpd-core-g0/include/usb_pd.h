@@ -127,6 +127,9 @@ typedef struct {
     UsbPdAnswer (*evaluate_power_role_swap)(void* context, uint8_t port);
     UsbPdAnswer (*evaluate_data_role_swap)(void* context, uint8_t port);
     UsbPdAnswer (*evaluate_vconn_swap)(void* context, uint8_t port);
+    UsbPdMissingCapabilitiesAction (*evaluate_missing_source_capabilities)(
+        void* context,
+        uint8_t port);
     void (*set_power)(void* context, uint8_t port, UsbPdPower power);
     void (*set_vconn)(void* context, uint8_t port, bool enabled);
     void (*wakeup)(void* context);
@@ -139,6 +142,7 @@ typedef struct {
     UsbPdDataRole data_role;
     bool vconn_source;
     UsbPdSpecRevision spec_revision;
+    bool spec_revision_negotiated;
     UsbPdCcPin pin;
     UsbPdContract contract;
 } UsbPdPortStatus;
@@ -159,7 +163,7 @@ bool usb_pd_request_power(uint8_t port, uint32_t rdo);
 bool usb_pd_send_source_capabilities(uint8_t port);
 bool usb_pd_send_hard_reset(uint8_t port);
 bool usb_pd_exit_power_delivery(uint8_t port);
-bool usb_pd_resume_power_delivery(uint8_t port, bool power_role_swap);
+bool usb_pd_resume_power_delivery(uint8_t port);
 
 bool usb_pd_signal_fast_role_swap(uint8_t port);
 

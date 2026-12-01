@@ -34,7 +34,7 @@ static void usbc_wakeup_callback(void* context) {
 
 static void usbc_update_status(Usbc* usbc) {
     const bool policy_changed = usbc_policy_take_status_change(usbc->policy);
-    const bool power_changed = usbc_power_take_fault_change(usbc->power);
+    const bool power_changed = usbc_power_take_status_change(usbc->power);
     const bool vbus_changed = usbc_vbus_take_level_change(usbc->vbus);
     if(!policy_changed && !power_changed && !vbus_changed) {
         return;

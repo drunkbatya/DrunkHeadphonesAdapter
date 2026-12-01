@@ -14,6 +14,20 @@ extern "C" {
 
 #define RECORD_USBC "usbc"
 
+typedef enum {
+    UsbcTcpp03PowerModeUnknown,
+    UsbcTcpp03PowerModeOff,
+    UsbcTcpp03PowerModeHibernate,
+    UsbcTcpp03PowerModeLowPower,
+    UsbcTcpp03PowerModeNormal,
+} UsbcTcpp03PowerMode;
+
+typedef struct {
+    UsbcTcpp03PowerMode power_mode;
+    bool provider_switch_closed;
+    bool vbus_discharge_enabled;
+} UsbcTcpp03State;
+
 typedef struct {
     UsbPdPortMode mode;
     bool attached;
@@ -21,14 +35,16 @@ typedef struct {
     UsbPdPowerRole power_role;
     UsbPdDataRole data_role;
     UsbPdCcPin cc_pin;
-    UsbPdRpCurrent partner_rp_current;
+    UsbPdRpCurrent rp_current;
     UsbPdSpecRevision spec_revision;
+    bool spec_revision_negotiated;
     UsbPdVbusLevel vbus_level;
     UsbPdContract contract;
     UsbPdCapabilities partner_source_capabilities;
     UsbPdCapabilities partner_sink_capabilities;
     UsbPdCapabilities offer;
     bool tcpp03_faulted;
+    UsbcTcpp03State tcpp03;
 } UsbcPortStatus;
 
 typedef struct {
