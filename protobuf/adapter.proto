@@ -126,6 +126,14 @@ enum UsbcVbusLevel {
     USBC_VBUS_LEVEL_ABOVE_SAFE_5V = 3;
 }
 
+enum UsbcTcpp03PowerMode {
+    USBC_TCPP03_POWER_MODE_UNKNOWN = 0;
+    USBC_TCPP03_POWER_MODE_OFF = 1;
+    USBC_TCPP03_POWER_MODE_HIBERNATE = 2;
+    USBC_TCPP03_POWER_MODE_LOW_POWER = 3;
+    USBC_TCPP03_POWER_MODE_NORMAL = 4;
+}
+
 message UsbcPortStatus {
     UsbcPortMode mode = 1;
     bool attached = 2;
@@ -133,7 +141,7 @@ message UsbcPortStatus {
     UsbcPowerRole power_role = 4;
     UsbcDataRole data_role = 5;
     UsbcCcPin cc_pin = 6;
-    UsbcRpCurrent partner_rp_current = 7;
+    UsbcRpCurrent rp_current = 7;
     UsbcSpecRevision spec_revision = 8;
     fixed32 contract_pdo = 9;
     fixed32 contract_rdo = 10;
@@ -142,6 +150,9 @@ message UsbcPortStatus {
     repeated fixed32 offer = 13;
     bool tcpp03_faulted = 14;
     UsbcVbusLevel vbus_level = 15;
+    UsbcTcpp03PowerMode tcpp03_power_mode = 16;
+    bool tcpp03_provider_switch_closed = 17;
+    bool tcpp03_vbus_discharge_enabled = 18;
 }
 
 message UsbcStatusRequest {
