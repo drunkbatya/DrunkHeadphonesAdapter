@@ -1,5 +1,7 @@
 #include <applications/services/usbc/usbc_vbus.h>
 
+#include <applications/services/usbc/usbc_log.h>
+
 #include <furi.h>
 #include <furi_hal.h>
 
@@ -145,7 +147,7 @@ static void usbc_vbus_check_ceiling(UsbcVbus* vbus) {
         UsbcVbusPort* port = &vbus->ports[i];
         const bool port_above = port->vbus_mv > vbus->ceiling_mv;
         if(port_above && !port->above_ceiling) {
-            FURI_LOG_W(
+            USBC_LOG_W(
                 TAG,
                 "%s VBUS %lu mV above %lu mV",
                 usbc_vbus_port_names[i],

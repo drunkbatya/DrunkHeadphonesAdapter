@@ -1,5 +1,7 @@
 #include <applications/services/usbc/usbc_bypass.h>
 
+#include <applications/services/usbc/usbc_log.h>
+
 #include <furi.h>
 #include <furi_hal.h>
 
@@ -34,7 +36,7 @@ static void usbc_bypass_apply(bool enabled) {
         furi_hal_gpio_write(&gpio_usb_mux_select, false);
         furi_hal_usb_enable();
     }
-    FURI_LOG_I(TAG, "USB data %s", enabled ? "bypassed to charger port" : "on adapter");
+    USBC_LOG_I(TAG, "USB data %s", enabled ? "bypassed to charger port" : "on adapter");
 }
 
 static bool usbc_bypass_take_flag(volatile bool* flag) {
@@ -47,7 +49,7 @@ static bool usbc_bypass_take_flag(volatile bool* flag) {
 
 static void usbc_bypass_stop_temporary(UsbcBypass* bypass, const char* reason) {
     bypass->temporary = false;
-    FURI_LOG_I(TAG, "Temporary bypass off, %s", reason);
+    USBC_LOG_I(TAG, "Temporary bypass off, %s", reason);
 }
 
 static uint32_t usbc_bypass_debounce_switch(UsbcBypass* bypass) {
@@ -70,7 +72,7 @@ static uint32_t usbc_bypass_debounce_switch(UsbcBypass* bypass) {
     const bool switch_on = furi_hal_gpio_read(&gpio_usb_bypass_switch);
     if(switch_on != bypass->switch_on) {
         bypass->switch_on = switch_on;
-        FURI_LOG_I(TAG, "Switch %s", switch_on ? "on" : "off");
+        USBC_LOG_I(TAG, "Switch %s", switch_on ? "on" : "off");
         if(bypass->temporary) {
             usbc_bypass_stop_temporary(bypass, "switch moved");
         }
@@ -80,7 +82,7 @@ static uint32_t usbc_bypass_debounce_switch(UsbcBypass* bypass) {
 
 static void usbc_bypass_start_temporary(UsbcBypass* bypass, bool charger_attached) {
     if(bypass->switch_on || bypass->temporary) {
-        FURI_LOG_W(
+        USBC_LOG_W(
             TAG,
             "Temporary bypass request ignored, switch %s, temporary %s",
             bypass->switch_on ? "on" : "off",
@@ -89,7 +91,7 @@ static void usbc_bypass_start_temporary(UsbcBypass* bypass, bool charger_attache
     }
     bypass->temporary = true;
     bypass->charger_attached_during_temporary = charger_attached;
-    FURI_LOG_I(
+    USBC_LOG_I(
         TAG, "Temporary bypass on, charger port %s", charger_attached ? "attached" : "empty");
 }
 

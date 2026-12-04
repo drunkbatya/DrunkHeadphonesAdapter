@@ -184,7 +184,7 @@ static PolicyEngineState dispatch_bist(PolicyEngine* pe) {
 }
 
 void policy_engine_dispatch_data_message(PolicyEngine* pe) {
-    PolicyEngineState next_state = PolicyEngineStateSendSoftReset;
+    PolicyEngineState next_state = PolicyEngineStateSendNotSupported;
 
     switch(POLICY_ENGINE_HEADER_MESSAGE_TYPE(pe->rx_header)) {
     case UsbPdDataMessageSourceCapabilities:
@@ -199,12 +199,8 @@ void policy_engine_dispatch_data_message(PolicyEngine* pe) {
         next_state = dispatch_bist(pe);
         break;
 
-    case UsbPdDataMessageAlert:
-    case UsbPdDataMessageGetCountryInfo:
-    case UsbPdDataMessageEnterUsb:
-    case UsbPdDataMessageEprRequest:
-    case UsbPdDataMessageEprMode:
-        next_state = PolicyEngineStateSendNotSupported;
+    case UsbPdDataMessageSinkCapabilities:
+        next_state = PolicyEngineStateSendSoftReset;
         break;
 
     case UsbPdDataMessageVendorDefined:
@@ -229,11 +225,15 @@ bool policy_engine_resolve_ams_conflict(PolicyEngine* pe) {
         return true;
     }
 
-    switch(pe->current_ams) {
-    case PolicyEngineAmsNone:
+    if(pe->current_ams == PolicyEngineAmsNone) {
         pe->state = PolicyEngineStateReady;
         return false;
+    }
+    if(policy_engine_is_data_message(pe, UsbPdDataMessageVendorDefined)) {
+        return true;
+    }
 
+    switch(pe->current_ams) {
     case PolicyEngineAmsSoftReset:
         pe->state = PolicyEngineStateHardReset;
         return true;
@@ -248,11 +248,15 @@ bool policy_engine_resolve_ams_conflict(PolicyEngine* pe) {
         pe->state = PolicyEngineStateHardReset;
         return true;
 
+    case PolicyEngineAmsFastRoleSwap:
+        pe->state = PolicyEngineStateErrorRecovery;
+        return true;
+
     case PolicyEngineAmsPowerNegotiation:
     case PolicyEngineAmsGetSourceCap:
     case PolicyEngineAmsGetSinkCap:
-    case PolicyEngineAmsFastRoleSwap:
-        pe->state = PolicyEngineStateErrorRecovery;
+        pe->state = (pe->power == PolicyEnginePowerTransition) ? PolicyEngineStateHardReset :
+                                                                 PolicyEngineStateSendSoftReset;
         return true;
 
     case PolicyEngineAmsPowerRoleSwap:

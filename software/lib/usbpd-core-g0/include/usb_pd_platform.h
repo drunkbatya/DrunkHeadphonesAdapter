@@ -35,6 +35,7 @@ void usb_pd_platform_set_rp(uint8_t port, UsbPdRpCurrent current);
 void usb_pd_platform_set_rd(uint8_t port);
 void usb_pd_platform_set_cc_open(uint8_t port);
 void usb_pd_platform_get_cc(uint8_t port, UsbPdCcState* cc1, UsbPdCcState* cc2);
+bool usb_pd_platform_is_cc_busy(uint8_t port);
 
 UsbPdVbusLevel usb_pd_platform_get_vbus_level(uint8_t port);
 

@@ -377,6 +377,12 @@ void furi_hal_usbpd_get_cc(FuriHalUsbPdId id, FuriHalUsbPdCcState* cc1, FuriHalU
         control, (status & UCPD_SR_TYPEC_VSTATE_CC2) >> UCPD_SR_TYPEC_VSTATE_CC2_Pos);
 }
 
+bool furi_hal_usbpd_is_cc_busy(FuriHalUsbPdId id) {
+    furi_check(id < FuriHalUsbPdIdMax);
+    const FuriHalUsbPd* port = &furi_hal_usbpd[id];
+    return port->receiving || port->transmitting;
+}
+
 void furi_hal_usbpd_set_receive_buffer(FuriHalUsbPdId id, uint8_t* buffer, size_t size) {
     furi_check(id < FuriHalUsbPdIdMax);
     furi_check(buffer);

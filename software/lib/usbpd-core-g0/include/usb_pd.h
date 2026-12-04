@@ -130,6 +130,7 @@ typedef struct {
     UsbPdMissingCapabilitiesAction (*evaluate_missing_source_capabilities)(
         void* context,
         uint8_t port);
+    bool (*is_sink_hard_reset_allowed)(void* context, uint8_t port);
     void (*set_power)(void* context, uint8_t port, UsbPdPower power);
     void (*set_vconn)(void* context, uint8_t port, bool enabled);
     void (*wakeup)(void* context);

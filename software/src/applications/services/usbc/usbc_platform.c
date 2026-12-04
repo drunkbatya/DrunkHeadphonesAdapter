@@ -150,6 +150,10 @@ void usb_pd_platform_get_cc(uint8_t port, UsbPdCcState* cc1, UsbPdCcState* cc2) 
     *cc2 = usbc_platform_get_cc_state(hal_cc2);
 }
 
+bool usb_pd_platform_is_cc_busy(uint8_t port) {
+    return furi_hal_usbpd_is_cc_busy(usbc_platform_get_id(port));
+}
+
 UsbPdVbusLevel usb_pd_platform_get_vbus_level(uint8_t port) {
     furi_check(port < UsbcPortCount);
     return usbc_vbus_get_level(usbc_platform.vbus, (UsbcPort)port);

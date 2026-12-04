@@ -128,7 +128,7 @@ static uint32_t source_on_capabilities_acknowledged(PolicyEngine* pe) {
     pe->flags.pd_connected = 1U;
     pe->caps_counter = 0U;
     pe->hard_reset_counter = 0U;
-    next_call_ms = policy_engine_start_sender_response_timer(pe);
+    next_call_ms = policy_engine_start_state_timer(pe, POLICY_ENGINE_T_SOURCE_WAIT_REQUEST);
     pe->state = PolicyEngineStateSourceWaitRequest;
     return next_call_ms;
 }
@@ -170,7 +170,7 @@ static uint32_t source_state_give_source_cap(PolicyEngine* pe) {
     ProtocolLayerTransmitResult result = policy_engine_source_send_capabilities(pe, false);
 
     if(result == ProtocolLayerTransmitResultAcknowledged) {
-        (void)policy_engine_start_sender_response_timer(pe);
+        (void)policy_engine_start_state_timer(pe, POLICY_ENGINE_T_SOURCE_WAIT_REQUEST);
         pe->current_ams = PolicyEngineAmsPowerNegotiation;
         pe->state = PolicyEngineStateSourceWaitRequest;
     } else if(result != ProtocolLayerTransmitResultWaitChunkRequest) {

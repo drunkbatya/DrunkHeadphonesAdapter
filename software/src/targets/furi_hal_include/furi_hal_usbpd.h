@@ -60,6 +60,8 @@ void furi_hal_usbpd_set_cc_open(FuriHalUsbPdId id);
 
 void furi_hal_usbpd_get_cc(FuriHalUsbPdId id, FuriHalUsbPdCcState* cc1, FuriHalUsbPdCcState* cc2);
 
+bool furi_hal_usbpd_is_cc_busy(FuriHalUsbPdId id);
+
 void furi_hal_usbpd_set_receive_buffer(FuriHalUsbPdId id, uint8_t* buffer, size_t size);
 
 void furi_hal_usbpd_start_communication(FuriHalUsbPdId id, FuriHalUsbPdCcPin pin);

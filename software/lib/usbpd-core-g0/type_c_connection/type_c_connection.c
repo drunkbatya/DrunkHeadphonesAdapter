@@ -72,6 +72,7 @@ static void type_c_connection_enter_state(
     connection->state = state;
     connection->state_entered_ms = now;
     connection->partner_observed = false;
+    connection->cc_busy = false;
 
     switch(state) {
     case TypeCConnectionStateDisabled:
@@ -219,6 +220,21 @@ static bool type_c_connection_read_active_pin(
     return cc2 == cc2_again;
 }
 
+static bool type_c_connection_is_cc_sample_skipped(
+    TypeCConnection* connection,
+    uint8_t port,
+    uint32_t now) {
+    if(!usb_pd_platform_is_cc_busy(port)) {
+        connection->cc_busy = false;
+        return false;
+    }
+    if(!connection->cc_busy) {
+        connection->cc_busy = true;
+        connection->cc_busy_since_ms = now;
+    }
+    return (now - connection->cc_busy_since_ms) < TYPE_C_CONNECTION_CC_BUSY_MAX_MS;
+}
+
 static uint32_t type_c_connection_observe(
     TypeCConnection* connection,
     const TypeCConnectionPartner* partner,
@@ -362,7 +378,9 @@ static uint32_t
     };
     uint32_t stable_ms;
 
-    if(!type_c_connection_read_active_pin(connection, port, &partner.state)) {
+    if(type_c_connection_is_cc_sample_skipped(connection, port, now) ||
+       !type_c_connection_read_active_pin(connection, port, &partner.state) ||
+       type_c_connection_is_cc_sample_skipped(connection, port, now)) {
         return TYPE_C_CONNECTION_POLL_MS;
     }
     if(partner.state == UsbPdCcStateRd) {

@@ -1,5 +1,7 @@
 #include <applications/services/usbc/usbc_power.h>
 
+#include <applications/services/usbc/usbc_log.h>
+
 #include <furi.h>
 #include <furi_hal.h>
 
@@ -179,7 +181,7 @@ static bool usbc_power_read_ack(UsbcPort i, Tcpp03Control* ack) {
 }
 
 static void usbc_power_log_control(UsbcPort i, const Tcpp03Control* control) {
-    FURI_LOG_I(
+    USBC_LOG_I(
         TAG,
         "TCPP03 0x%02X %s, provider switch %s, discharge %s",
         usbc_power_addresses[i] >> 1,
@@ -202,20 +204,20 @@ static void
     const uint32_t now = furi_get_tick();
 
     if(port->written.provider_switch_closed && !control->provider_switch_closed) {
-        FURI_LOG_E(
+        USBC_LOG_E(
             TAG, "TCPP03 0x%02X provider switch open write failed", usbc_power_addresses[i] >> 1);
         port->write_failing = false;
         usbc_power_set_faulted(power, i);
         return;
     }
     if(!port->write_failing) {
-        FURI_LOG_E(TAG, "TCPP03 0x%02X write failed", usbc_power_addresses[i] >> 1);
+        USBC_LOG_E(TAG, "TCPP03 0x%02X write failed", usbc_power_addresses[i] >> 1);
         port->write_failing = true;
         port->write_failing_since_tick = now;
         return;
     }
     if((now - port->write_failing_since_tick) >= furi_ms_to_ticks(USBC_POWER_FAULT_TIMEOUT_MS)) {
-        FURI_LOG_E(
+        USBC_LOG_E(
             TAG,
             "TCPP03 0x%02X write failed for %u ms",
             usbc_power_addresses[i] >> 1,
@@ -231,7 +233,7 @@ static void usbc_power_update_acknowledged(UsbcPower* power, UsbcPort i) {
     const bool known = usbc_power_read_ack(i, &acknowledged);
 
     if(!known) {
-        FURI_LOG_E(TAG, "TCPP03 0x%02X ack read failed", usbc_power_addresses[i] >> 1);
+        USBC_LOG_E(TAG, "TCPP03 0x%02X ack read failed", usbc_power_addresses[i] >> 1);
     }
     if((known != port->acknowledged_known) ||
        (known && !usbc_power_is_control_equal(&acknowledged, &port->acknowledged))) {
@@ -249,7 +251,7 @@ static bool usbc_power_is_ocp_recovery_word(const Tcpp03Control* control) {
 
 static void usbc_power_apply(UsbcPower* power) {
     if(power->provider_blocked && !usbc_power_is_provider_closed(power)) {
-        FURI_LOG_I(TAG, "Provider switch unblocked");
+        USBC_LOG_I(TAG, "Provider switch unblocked");
         power->provider_blocked = false;
     }
     for(UsbcPort i = 0; i < UsbcPortCount; i++) {
@@ -266,7 +268,7 @@ static void usbc_power_apply(UsbcPower* power) {
             continue;
         }
         if(port->write_failing) {
-            FURI_LOG_I(TAG, "TCPP03 0x%02X write recovered", usbc_power_addresses[i] >> 1);
+            USBC_LOG_I(TAG, "TCPP03 0x%02X write recovered", usbc_power_addresses[i] >> 1);
             port->write_failing = false;
         }
         if((control.power_mode == Tcpp03PowerModeNormal) &&
@@ -278,7 +280,7 @@ static void usbc_power_apply(UsbcPower* power) {
         usbc_power_log_control(i, &control);
         usbc_power_update_acknowledged(power, i);
         if(port->ocp_recovery_pending && usbc_power_is_ocp_recovery_word(&control)) {
-            FURI_LOG_I(
+            USBC_LOG_I(
                 TAG, "TCPP03 0x%02X OCP recovery word written", usbc_power_addresses[i] >> 1);
             port->ocp_recovery_pending = false;
         }
@@ -312,7 +314,7 @@ static void usbc_power_trip(UsbcPower* power, UsbcPort i, bool ocp) {
         power->provider_blocked = true;
     }
     if(usbc_power_is_trip_limit_reached(port)) {
-        FURI_LOG_E(
+        USBC_LOG_E(
             TAG,
             "TCPP03 0x%02X tripped %u times in %u ms",
             usbc_power_addresses[i] >> 1,
@@ -337,17 +339,17 @@ static void usbc_power_check_flags(UsbcPower* power, UsbcPort i) {
         return;
     }
     if(!usbc_power_read_flags(i, &flags)) {
-        FURI_LOG_E(TAG, "TCPP03 0x%02X flags read failed", usbc_power_addresses[i] >> 1);
+        USBC_LOG_E(TAG, "TCPP03 0x%02X flags read failed", usbc_power_addresses[i] >> 1);
         usbc_power_set_faulted(power, i);
         return;
     }
     usbc_power_update_acknowledged(power, i);
     if(flags & USBC_POWER_TRIP_FLAGS) {
-        FURI_LOG_E(
+        USBC_LOG_E(
             TAG, "TCPP03 0x%02X tripped, flags 0x%02X", usbc_power_addresses[i] >> 1, flags);
         usbc_power_trip(power, i, flags & USBC_POWER_OCP_FLAGS);
     } else if(flags & USBC_POWER_FAULT_FLAGS) {
-        FURI_LOG_W(TAG, "TCPP03 0x%02X flags 0x%02X", usbc_power_addresses[i] >> 1, flags);
+        USBC_LOG_W(TAG, "TCPP03 0x%02X flags 0x%02X", usbc_power_addresses[i] >> 1, flags);
     }
 }
 
@@ -384,12 +386,12 @@ UsbcPower*
         UsbcPowerPort* port = &power->ports[i];
         port->written = usbc_power_get_control(power, i);
         if(!usbc_power_init_chip(i)) {
-            FURI_LOG_E(TAG, "TCPP03 0x%02X init failed", usbc_power_addresses[i] >> 1);
+            USBC_LOG_E(TAG, "TCPP03 0x%02X init failed", usbc_power_addresses[i] >> 1);
             usbc_power_set_faulted(power, i);
             continue;
         }
         if(!usbc_power_write_chip(i, &port->written)) {
-            FURI_LOG_E(TAG, "TCPP03 0x%02X write failed", usbc_power_addresses[i] >> 1);
+            USBC_LOG_E(TAG, "TCPP03 0x%02X write failed", usbc_power_addresses[i] >> 1);
             usbc_power_set_faulted(power, i);
             continue;
         }

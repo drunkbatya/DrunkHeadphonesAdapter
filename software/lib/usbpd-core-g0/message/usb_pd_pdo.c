@@ -21,6 +21,8 @@
 #define USB_PD_PDO_FRS_MASK             (0x3u << USB_PD_PDO_FRS_POSITION)
 #define USB_PD_RDO_POSITION_POSITION    28u
 #define USB_PD_RDO_CAPABILITY_MISMATCH  (1u << 26)
+#define USB_PD_RDO_USB_COMMUNICATIONS   (1u << 25)
+#define USB_PD_RDO_NO_USB_SUSPEND       (1u << 24)
 #define USB_PD_RDO_CURRENT_POSITION     10u
 #define USB_PD_RDO_PPS_VOLTAGE_POSITION 9u
 #define USB_PD_FIXED_VOLTAGE_UNIT_MV    50u
@@ -247,4 +249,18 @@ uint32_t usb_pd_rdo_set_capability_mismatch(uint32_t rdo, bool capability_mismat
         return rdo | USB_PD_RDO_CAPABILITY_MISMATCH;
     }
     return rdo & ~USB_PD_RDO_CAPABILITY_MISMATCH;
+}
+
+uint32_t usb_pd_rdo_set_usb_communications_capable(uint32_t rdo, bool usb_communications_capable) {
+    if(usb_communications_capable) {
+        return rdo | USB_PD_RDO_USB_COMMUNICATIONS;
+    }
+    return rdo & ~USB_PD_RDO_USB_COMMUNICATIONS;
+}
+
+uint32_t usb_pd_rdo_set_no_usb_suspend(uint32_t rdo, bool no_usb_suspend) {
+    if(no_usb_suspend) {
+        return rdo | USB_PD_RDO_NO_USB_SUSPEND;
+    }
+    return rdo & ~USB_PD_RDO_NO_USB_SUSPEND;
 }

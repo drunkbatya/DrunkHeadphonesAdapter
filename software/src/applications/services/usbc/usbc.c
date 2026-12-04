@@ -1,5 +1,6 @@
 #include <applications/services/usbc/usbc.h>
 #include <applications/services/usbc/usbc_bypass.h>
+#include <applications/services/usbc/usbc_log.h>
 #include <applications/services/usbc/usbc_platform.h>
 #include <applications/services/usbc/usbc_policy.h>
 #include <applications/services/usbc/usbc_power.h>
@@ -55,8 +56,10 @@ static void usbc_process(Usbc* usbc) {
         usbc_policy_is_attached(usbc->policy, UsbcPortCharger));
     usbc_policy_set_usb_bypass(usbc->policy, usbc_bypass_is_enabled(usbc->bypass));
     const uint32_t power_next_ms = usbc_power_get_next_ms(usbc->power);
-    const uint32_t next_ms =
-        MIN(MIN(vbus_next_ms, bypass_next_ms), MIN(policy_next_ms, power_next_ms));
+    uint32_t next_ms = MIN(MIN(vbus_next_ms, bypass_next_ms), MIN(policy_next_ms, power_next_ms));
+    if((next_ms != 0) && usbc_log_flush_line()) {
+        next_ms = 0;
+    }
 
     if(next_ms == 0) {
         furi_event_loop_timer_stop(usbc->process_timer);

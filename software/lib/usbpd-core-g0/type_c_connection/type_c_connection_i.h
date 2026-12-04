@@ -5,13 +5,14 @@
 
 #define TYPE_C_CONNECTION_CC_DEBOUNCE_MS     120u
 #define TYPE_C_CONNECTION_PD_DEBOUNCE_MS     12u
-#define TYPE_C_CONNECTION_SRC_DISCONNECT_MS  2u
+#define TYPE_C_CONNECTION_SRC_DISCONNECT_MS  10u
 #define TYPE_C_CONNECTION_ERROR_RECOVERY_MS  26u
 #define TYPE_C_CONNECTION_DRP_SOURCE_MS      40u
 #define TYPE_C_CONNECTION_DRP_SINK_MS        40u
 #define TYPE_C_CONNECTION_DRP_TRY_MS         100u
 #define TYPE_C_CONNECTION_TRY_CC_DEBOUNCE_MS 15u
 #define TYPE_C_CONNECTION_POLL_MS            2u
+#define TYPE_C_CONNECTION_CC_BUSY_MAX_MS     5u
 #define TYPE_C_CONNECTION_WAIT_FOREVER       UINT32_MAX
 
 typedef enum {
@@ -59,6 +60,8 @@ typedef struct {
     bool partner_observed;
     TypeCConnectionPartner observed_partner;
     uint32_t partner_stable_since_ms;
+    bool cc_busy;
+    uint32_t cc_busy_since_ms;
     TypeCConnectionCallback callback;
     void* context;
 } TypeCConnection;

@@ -30,7 +30,7 @@ static ProtocolLayerTransmitResult transmit_handle_result(
             return ProtocolLayerTransmitResultFailed;
         }
         if(pe->power == PolicyEnginePowerTransition) {
-            if(!is_soft_reset) {
+            if(!is_soft_reset && (pe->current_ams == PolicyEngineAmsPowerRoleSwap)) {
                 error_state = PolicyEngineStateErrorRecovery;
             }
         } else if(!is_soft_reset) {

@@ -213,6 +213,12 @@ static void sink_start_hard_reset(PolicyEngine* pe, bool received) {
 static uint32_t sink_state_hard_reset(PolicyEngine* pe) {
     policy_engine_disable_vconn_if_sourcing(pe);
     policy_engine_set_swap_ongoing(pe, false);
+    if(!pe->hard_reset_in_progress &&
+       !pe->callbacks->is_sink_hard_reset_allowed(pe->context, pe->port)) {
+        policy_engine_discard_requests(pe);
+        sink_enter_power_delivery_exited(pe);
+        return POLICY_ENGINE_NEXT_CALL_IDLE;
+    }
     policy_engine_set_power_state(pe, PolicyEnginePowerDefault);
     if(pe->hard_reset_counter <= POLICY_ENGINE_N_HARD_RESET_COUNT) {
         pe->hard_reset_counter++;
@@ -514,10 +520,10 @@ static uint32_t sink_state_give_source_cap(PolicyEngine* pe) {
             source_capabilities.count,
             PolicyEngineStateReady,
             POLICY_ENGINE_MESSAGE_WITHIN_AMS);
-    } else {
-        pe->state = PolicyEngineStateReady;
+        return POLICY_ENGINE_NEXT_CALL_DEFAULT;
     }
-    return POLICY_ENGINE_NEXT_CALL_DEFAULT;
+    pe->state = PolicyEngineStateSendNotSupported;
+    return POLICY_ENGINE_NEXT_CALL_NOW;
 }
 
 static uint32_t sink_state_get_pps_status(PolicyEngine* pe) {

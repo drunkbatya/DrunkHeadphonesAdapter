@@ -41,5 +41,7 @@ uint32_t usb_pd_rdo_make(
     uint32_t pps_voltage_mv);
 bool usb_pd_rdo_is_capability_mismatch(uint32_t rdo);
 uint32_t usb_pd_rdo_set_capability_mismatch(uint32_t rdo, bool capability_mismatch);
+uint32_t usb_pd_rdo_set_usb_communications_capable(uint32_t rdo, bool usb_communications_capable);
+uint32_t usb_pd_rdo_set_no_usb_suspend(uint32_t rdo, bool no_usb_suspend);
 
 #endif
